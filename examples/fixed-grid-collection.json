@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "four-by-three-sample",
+  "label": "Twelve visible slots per page",
+  "layout": "auto-grid",
+  "layoutOptions": {
+    "columns": 4,
+    "rows": 3,
+    "flow": "row",
+    "overflow": "paginate",
+    "columnGapPx": 7,
+    "rowGapPx": 7
+  },
+  "browser": {
+    "pagination": "pages",
+    "pageSize": 12
+  },
+  "items": [
+    {
+      "id": "project-1",
+      "label": "Project 1"
+    },
+    {
+      "id": "project-2",
+      "label": "Project 2"
+    },
+    {
+      "id": "project-3",
+      "label": "Project 3"
+    },
+    {
+      "id": "project-4",
+      "label": "Project 4"
+    },
+    {
+      "id": "project-5",
+      "label": "Project 5"
+    },
+    {
+      "id": "project-6",
+      "label": "Project 6"
+    },
+    {
+      "id": "project-7",
+      "label": "Project 7"
+    },
+    {
+      "id": "project-8",
+      "label": "Project 8"
+    },
+    {
+      "id": "project-9",
+      "label": "Project 9"
+    },
+    {
+      "id": "project-10",
+      "label": "Project 10"
+    },
+    {
+      "id": "project-11",
+      "label": "Project 11"
+    },
+    {
+      "id": "project-12",
+      "label": "Project 12"
+    },
+    {
+      "id": "project-13",
+      "label": "Project 13"
+    },
+    {
+      "id": "project-14",
+      "label": "Project 14"
+    },
+    {
+      "id": "project-15",
+      "label": "Project 15"
+    },
+    {
+      "id": "project-16",
+      "label": "Project 16"
+    },
+    {
+      "id": "project-17",
+      "label": "Project 17"
+    },
+    {
+      "id": "project-18",
+      "label": "Project 18"
+    },
+    {
+      "id": "project-19",
+      "label": "Project 19"
+    },
+    {
+      "id": "project-20",
+      "label": "Project 20"
+    },
+    {
+      "id": "project-21",
+      "label": "Project 21"
+    },
+    {
+      "id": "project-22",
+      "label": "Project 22"
+    },
+    {
+      "id": "project-23",
+      "label": "Project 23"
+    },
+    {
+      "id": "project-24",
+      "label": "Project 24"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "responsive-catalog-sample",
+  "label": "Dynamic catalogue",
+  "description": "Example of fluid grid and responsive column overrides. Not a renderer.",
+  "layout": "auto-grid",
+  "layoutOptions": {
+    "columns": "auto",
+    "rows": "auto",
+    "minColumns": 1,
+    "maxColumns": 8,
+    "flow": "row",
+    "columnGapPx": 9,
+    "rowGapPx": 12,
+    "breakpoints": [
+      {
+        "minWidthPx": 0,
+        "columns": 2
+      },
+      {
+        "minWidthPx": 640,
+        "columns": 4
+      },
+      {
+        "minWidthPx": 1100,
+        "columns": 6
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "a",
+      "label": "Album A",
+      "span": {
+        "columnSpan": 2,
+        "rowSpan": 2
+      }
+    },
+    {
+      "id": "b",
+      "label": "Album B"
+    },
+    {
+      "id": "c",
+      "label": "Album C"
+    }
+  ]
+}

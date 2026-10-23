@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "id": "blcklab-m4-gallery",
+  "label": "BLCKLAB \u00b7 Identity Lab",
+  "description": "Demonstrates 12 item-defined composition variants",
+  "layout": "auto-grid",
+  "layoutOptions": {
+    "columns": 4,
+    "rows": 3,
+    "overflow": "paginate",
+    "columnGapPx": 12,
+    "rowGapPx": 12,
+    "breakpoints": [
+      {
+        "minWidthPx": 0,
+        "columns": 2,
+        "rows": 6
+      },
+      {
+        "minWidthPx": 670,
+        "columns": 3,
+        "rows": 4
+      },
+      {
+        "minWidthPx": 1020,
+        "columns": 4,
+        "rows": 3
+      }
+    ]
+  },
+  "browser": {
+    "searchable": true,
+    "categoryFilter": true,
+    "pagination": "pages",
+    "pageSize": 12,
+    "showFeaturedPreview": true,
+    "allowFullscreen": true
+  },
+  "tile": {
+    "minSizePx": 142,
+    "aspectRatio": 1,
+    "symbolStrategy": "smart-two",
+    "material": "glass",
+    "variant": "classic"
+  },
+  "categories": [
+    {
+      "id": "astronomy",
+      "label": "Astronomy"
+    },
+    {
+      "id": "media",
+      "label": "Media"
+    },
+    {
+      "id": "graphics",
+      "label": "Graphics"
+    },
+    {
+      "id": "interface",
+      "label": "Interface"
+    },
+    {
+      "id": "developer-tools",
+      "label": "Developer tools"
+    }
+  ],
+  "items": [
+    {
+      "id": "luna",
+      "label": "Luna",
+      "symbol": "Lu",
+      "number": 1,
+      "categoryIds": [
+        "astronomy"
+      ],
+      "description": "Illustrative identity composition for Luna: illustrated layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#9482ee",
+        "variant": "illustrated",
+        "material": "glass",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "lg"
+        },
+        "backgroundImage": {
+          "src": "./assets/luna.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        },
+        "glass": {
+          "blurPx": 18,
+          "tintOpacity": 0.58,
+          "highlightOpacity": 0.55,
+          "borderOpacity": 0.35
+        }
+      }
+    },
+    {
+      "id": "siriusx",
+      "label": "SiriusX",
+      "symbol": "Sx",
+      "number": 2,
+      "categoryIds": [
+        "astronomy"
+      ],
+      "description": "Illustrative identity composition for SiriusX: split layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#628df8",
+        "variant": "split",
+        "material": "soft",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "split": {
+          "direction": "horizontal",
+          "ratio": [
+            0.9,
+            1.15
+          ],
+          "divider": true
+        },
+        "backgroundImage": {
+          "src": "./assets/stars.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "kineox",
+      "label": "Kineox",
+      "symbol": "Ki",
+      "number": 3,
+      "categoryIds": [
+        "media"
+      ],
+      "description": "Illustrative identity composition for Kineox: hero layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#f59b9a",
+        "variant": "hero",
+        "material": "outlined",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "foregroundImage": {
+          "src": "./assets/play.svg",
+          "opacity": 0.96,
+          "scale": 0.87,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "anyo",
+      "label": "Anyo",
+      "symbol": "An",
+      "number": 4,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Illustrative identity composition for Anyo: split layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#835ce0",
+        "variant": "split",
+        "material": "elevated",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "split": {
+          "direction": "vertical",
+          "ratio": [
+            0.9,
+            1.15
+          ],
+          "divider": true
+        },
+        "backgroundImage": {
+          "src": "./assets/planet.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "grapheox",
+      "label": "Grapheox",
+      "symbol": "Gr",
+      "number": 5,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Illustrative identity composition for Grapheox: stacked layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#35b7ad",
+        "variant": "stacked",
+        "material": "frosted",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "foregroundImage": {
+          "src": "./assets/chart.svg",
+          "opacity": 0.96,
+          "scale": 0.87,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "bridge",
+      "label": "Bridge",
+      "symbol": "Br",
+      "number": 6,
+      "categoryIds": [
+        "interface"
+      ],
+      "description": "Illustrative identity composition for Bridge: classic layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#a89aef",
+        "variant": "classic",
+        "material": "glass",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "backgroundImage": {
+          "src": "./assets/planet.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "neirox",
+      "label": "NeiroX",
+      "symbol": "Ne",
+      "number": 7,
+      "categoryIds": [
+        "media"
+      ],
+      "description": "Illustrative identity composition for NeiroX: illustrated layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#f0ae69",
+        "variant": "illustrated",
+        "material": "soft",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "lg"
+        },
+        "backgroundImage": {
+          "src": "./assets/play.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "qrypt",
+      "label": "Qrypt",
+      "symbol": "Qy",
+      "number": 8,
+      "categoryIds": [
+        "developer-tools"
+      ],
+      "description": "Illustrative identity composition for Qrypt: split layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#505dc7",
+        "variant": "split",
+        "material": "outlined",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "split": {
+          "direction": "vertical",
+          "ratio": [
+            0.9,
+            1.15
+          ],
+          "divider": true
+        },
+        "backgroundImage": {
+          "src": "./assets/qr.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "sekai64",
+      "label": "Sekai64",
+      "symbol": "Sk",
+      "number": 9,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Illustrative identity composition for Sekai64: badge layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#9973ef",
+        "variant": "badge",
+        "material": "elevated",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        }
+      }
+    },
+    {
+      "id": "omnimatrix",
+      "label": "OmniMatrix",
+      "symbol": "Om",
+      "number": 10,
+      "categoryIds": [
+        "developer-tools"
+      ],
+      "description": "Illustrative identity composition for OmniMatrix: hero layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#e985c5",
+        "variant": "hero",
+        "material": "frosted",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "foregroundImage": {
+          "src": "./assets/qr.svg",
+          "opacity": 0.96,
+          "scale": 0.87,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "solis",
+      "label": "Solis",
+      "symbol": "So",
+      "number": 11,
+      "categoryIds": [
+        "interface"
+      ],
+      "description": "Illustrative identity composition for Solis: symbol-only layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#eea54d",
+        "variant": "symbol-only",
+        "material": "glass",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "lg"
+        },
+        "backgroundImage": {
+          "src": "./assets/stars.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    },
+    {
+      "id": "helios",
+      "label": "Helios",
+      "symbol": "He",
+      "number": 12,
+      "categoryIds": [
+        "astronomy"
+      ],
+      "description": "Illustrative identity composition for Helios: split layout with configurable artwork, material and typography.",
+      "visual": {
+        "accent": "#db9c39",
+        "variant": "split",
+        "material": "soft",
+        "text": {
+          "showCategory": true,
+          "symbolSize": "md"
+        },
+        "split": {
+          "direction": "horizontal",
+          "ratio": [
+            0.9,
+            1.15
+          ],
+          "divider": true
+        },
+        "backgroundImage": {
+          "src": "./assets/planet.svg",
+          "opacity": 0.23,
+          "scale": 1.13,
+          "fit": "contain",
+          "position": "center"
+        }
+      }
+    }
+  ]
+}

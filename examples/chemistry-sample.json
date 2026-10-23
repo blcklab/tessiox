@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "chemistry-first-ten-example",
+  "label": "Chemical elements — first ten (M0 sample only)",
+  "description": "Illustrative, partial schema example. M3 will supply the complete externally importable, verified 118-element dataset.",
+  "layout": "positioned",
+  "layoutOptions": {
+    "columns": 18,
+    "rows": 7,
+    "overflow": "error",
+    "columnGapPx": 6,
+    "rowGapPx": 6
+  },
+  "theme": "classic-minimal",
+  "categories": [
+    {
+      "id": "nonmetal",
+      "label": "Nonmetals"
+    },
+    {
+      "id": "noble-gas",
+      "label": "Noble gases"
+    },
+    {
+      "id": "alkali-metal",
+      "label": "Alkali metals"
+    },
+    {
+      "id": "alkaline-earth",
+      "label": "Alkaline earth metals"
+    },
+    {
+      "id": "metalloid",
+      "label": "Metalloids"
+    },
+    {
+      "id": "halogen",
+      "label": "Halogens"
+    }
+  ],
+  "items": [
+    {
+      "id": "element-1",
+      "label": "Hydrogen",
+      "symbol": "H",
+      "number": 1,
+      "categoryIds": [
+        "nonmetal"
+      ],
+      "position": {
+        "row": 1,
+        "column": 1
+      },
+      "metadata": {
+        "atomicNumber": 1,
+        "group": 1,
+        "period": 1
+      }
+    },
+    {
+      "id": "element-2",
+      "label": "Helium",
+      "symbol": "He",
+      "number": 2,
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "position": {
+        "row": 1,
+        "column": 18
+      },
+      "metadata": {
+        "atomicNumber": 2,
+        "group": 18,
+        "period": 1
+      }
+    },
+    {
+      "id": "element-3",
+      "label": "Lithium",
+      "symbol": "Li",
+      "number": 3,
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 1
+      },
+      "metadata": {
+        "atomicNumber": 3,
+        "group": 1,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-4",
+      "label": "Beryllium",
+      "symbol": "Be",
+      "number": 4,
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 2,
+        "column": 2
+      },
+      "metadata": {
+        "atomicNumber": 4,
+        "group": 2,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-5",
+      "label": "Boron",
+      "symbol": "B",
+      "number": 5,
+      "categoryIds": [
+        "metalloid"
+      ],
+      "position": {
+        "row": 2,
+        "column": 13
+      },
+      "metadata": {
+        "atomicNumber": 5,
+        "group": 13,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-6",
+      "label": "Carbon",
+      "symbol": "C",
+      "number": 6,
+      "categoryIds": [
+        "nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 14
+      },
+      "metadata": {
+        "atomicNumber": 6,
+        "group": 14,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-7",
+      "label": "Nitrogen",
+      "symbol": "N",
+      "number": 7,
+      "categoryIds": [
+        "nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 15
+      },
+      "metadata": {
+        "atomicNumber": 7,
+        "group": 15,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-8",
+      "label": "Oxygen",
+      "symbol": "O",
+      "number": 8,
+      "categoryIds": [
+        "nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 16
+      },
+      "metadata": {
+        "atomicNumber": 8,
+        "group": 16,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-9",
+      "label": "Fluorine",
+      "symbol": "F",
+      "number": 9,
+      "categoryIds": [
+        "halogen"
+      ],
+      "position": {
+        "row": 2,
+        "column": 17
+      },
+      "metadata": {
+        "atomicNumber": 9,
+        "group": 17,
+        "period": 2
+      }
+    },
+    {
+      "id": "element-10",
+      "label": "Neon",
+      "symbol": "Ne",
+      "number": 10,
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "position": {
+        "row": 2,
+        "column": 18
+      },
+      "metadata": {
+        "atomicNumber": 10,
+        "group": 18,
+        "period": 2
+      }
+    }
+  ]
+}

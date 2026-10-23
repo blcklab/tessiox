@@ -1,0 +1,4812 @@
+{
+  "schemaVersion": 1,
+  "id": "chemistry-periodic-table-118",
+  "label": "Periodic Table of the Elements",
+  "description": "118 named chemical elements. Optional example collection, not a core default. Detached lanthanoid and actinoid series follow rows 8 and 9.",
+  "layout": "positioned",
+  "layoutOptions": {
+    "columns": 18,
+    "rows": 9,
+    "overflow": "error",
+    "columnGapPx": 5,
+    "rowGapPx": 5
+  },
+  "theme": "classic-minimal",
+  "tile": {
+    "minSizePx": 78,
+    "maxSizePx": 94,
+    "aspectRatio": 1,
+    "symbolStrategy": "none"
+  },
+  "browser": {
+    "searchable": true,
+    "categoryFilter": true,
+    "pagination": "none",
+    "showFeaturedPreview": true,
+    "allowFullscreen": true
+  },
+  "categories": [
+    {
+      "id": "alkali-metal",
+      "label": "Alkali metals",
+      "accent": "#e4866b"
+    },
+    {
+      "id": "alkaline-earth",
+      "label": "Alkaline earth metals",
+      "accent": "#ddac65"
+    },
+    {
+      "id": "transition-metal",
+      "label": "Transition metals",
+      "accent": "#7b98e0"
+    },
+    {
+      "id": "post-transition-metal",
+      "label": "Post-transition metals",
+      "accent": "#66afad"
+    },
+    {
+      "id": "metalloid",
+      "label": "Metalloids",
+      "accent": "#8ca85f"
+    },
+    {
+      "id": "reactive-nonmetal",
+      "label": "Reactive nonmetals",
+      "accent": "#6dbda7"
+    },
+    {
+      "id": "halogen",
+      "label": "Halogens",
+      "accent": "#b989df"
+    },
+    {
+      "id": "noble-gas",
+      "label": "Noble gases",
+      "accent": "#ad8fdd"
+    },
+    {
+      "id": "lanthanoid",
+      "label": "Lanthanoids",
+      "accent": "#d19bc0"
+    },
+    {
+      "id": "actinoid",
+      "label": "Actinoids",
+      "accent": "#d9a276"
+    }
+  ],
+  "items": [
+    {
+      "id": "element-1",
+      "label": "Hydrogen",
+      "symbol": "H",
+      "number": 1,
+      "description": "Hydrogen (H) · atomic number 1 · period 1. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "H",
+        "period-1",
+        "s",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 1,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/1",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 1,
+        "period": 1,
+        "group": 1,
+        "block": "s",
+        "series": "reactive-nonmetal",
+        "tableRow": 1,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-2",
+      "label": "Helium",
+      "symbol": "He",
+      "number": 2,
+      "description": "Helium (He) · atomic number 2 · period 1. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "He",
+        "period-1",
+        "s",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 1,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/2",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 2,
+        "period": 1,
+        "group": 18,
+        "block": "s",
+        "series": "noble-gas",
+        "tableRow": 1,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-3",
+      "label": "Lithium",
+      "symbol": "Li",
+      "number": 3,
+      "description": "Lithium (Li) · atomic number 3 · period 2. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "Li",
+        "period-2",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/3",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 3,
+        "period": 2,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 2,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-4",
+      "label": "Beryllium",
+      "symbol": "Be",
+      "number": 4,
+      "description": "Beryllium (Be) · atomic number 4 · period 2. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Be",
+        "period-2",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 2,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/4",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 4,
+        "period": 2,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 2,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-5",
+      "label": "Boron",
+      "symbol": "B",
+      "number": 5,
+      "description": "Boron (B) · atomic number 5 · period 2. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "B",
+        "period-2",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 2,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/5",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 5,
+        "period": 2,
+        "group": 13,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 2,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-6",
+      "label": "Carbon",
+      "symbol": "C",
+      "number": 6,
+      "description": "Carbon (C) · atomic number 6 · period 2. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "C",
+        "period-2",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 6,
+        "period": 2,
+        "group": 14,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 2,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-7",
+      "label": "Nitrogen",
+      "symbol": "N",
+      "number": 7,
+      "description": "Nitrogen (N) · atomic number 7 · period 2. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "N",
+        "period-2",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/7",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 7,
+        "period": 2,
+        "group": 15,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 2,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-8",
+      "label": "Oxygen",
+      "symbol": "O",
+      "number": 8,
+      "description": "Oxygen (O) · atomic number 8 · period 2. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "O",
+        "period-2",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 2,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/8",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 8,
+        "period": 2,
+        "group": 16,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 2,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-9",
+      "label": "Fluorine",
+      "symbol": "F",
+      "number": 9,
+      "description": "Fluorine (F) · atomic number 9 · period 2. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "F",
+        "period-2",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 2,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/9",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 9,
+        "period": 2,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 2,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-10",
+      "label": "Neon",
+      "symbol": "Ne",
+      "number": 10,
+      "description": "Neon (Ne) · atomic number 10 · period 2. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Ne",
+        "period-2",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 2,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/10",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 10,
+        "period": 2,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 2,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-11",
+      "label": "Sodium",
+      "symbol": "Na",
+      "number": 11,
+      "description": "Sodium (Na) · atomic number 11 · period 3. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "Na",
+        "period-3",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 3,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/11",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 11,
+        "period": 3,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 3,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-12",
+      "label": "Magnesium",
+      "symbol": "Mg",
+      "number": 12,
+      "description": "Magnesium (Mg) · atomic number 12 · period 3. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Mg",
+        "period-3",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 3,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/12",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 12,
+        "period": 3,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 3,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-13",
+      "label": "Aluminium",
+      "symbol": "Al",
+      "number": 13,
+      "description": "Aluminium (Al) · atomic number 13 · period 3. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Al",
+        "period-3",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 3,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/13",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 13,
+        "period": 3,
+        "group": 13,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 3,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-14",
+      "label": "Silicon",
+      "symbol": "Si",
+      "number": 14,
+      "description": "Silicon (Si) · atomic number 14 · period 3. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "Si",
+        "period-3",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 3,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/14",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 14,
+        "period": 3,
+        "group": 14,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 3,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-15",
+      "label": "Phosphorus",
+      "symbol": "P",
+      "number": 15,
+      "description": "Phosphorus (P) · atomic number 15 · period 3. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "P",
+        "period-3",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 3,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/15",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 15,
+        "period": 3,
+        "group": 15,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 3,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-16",
+      "label": "Sulfur",
+      "symbol": "S",
+      "number": 16,
+      "description": "Sulfur (S) · atomic number 16 · period 3. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "S",
+        "period-3",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 3,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/16",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 16,
+        "period": 3,
+        "group": 16,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 3,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-17",
+      "label": "Chlorine",
+      "symbol": "Cl",
+      "number": 17,
+      "description": "Chlorine (Cl) · atomic number 17 · period 3. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "Cl",
+        "period-3",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 3,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/17",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 17,
+        "period": 3,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 3,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-18",
+      "label": "Argon",
+      "symbol": "Ar",
+      "number": 18,
+      "description": "Argon (Ar) · atomic number 18 · period 3. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Ar",
+        "period-3",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 3,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 18,
+        "period": 3,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 3,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-19",
+      "label": "Potassium",
+      "symbol": "K",
+      "number": 19,
+      "description": "Potassium (K) · atomic number 19 · period 4. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "K",
+        "period-4",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 19,
+        "period": 4,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 4,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-20",
+      "label": "Calcium",
+      "symbol": "Ca",
+      "number": 20,
+      "description": "Calcium (Ca) · atomic number 20 · period 4. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Ca",
+        "period-4",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 4,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/20",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 20,
+        "period": 4,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 4,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-21",
+      "label": "Scandium",
+      "symbol": "Sc",
+      "number": 21,
+      "description": "Scandium (Sc) · atomic number 21 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Sc",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 3
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/21",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 21,
+        "period": 4,
+        "group": 3,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 3
+      }
+    },
+    {
+      "id": "element-22",
+      "label": "Titanium",
+      "symbol": "Ti",
+      "number": 22,
+      "description": "Titanium (Ti) · atomic number 22 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ti",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/22",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 22,
+        "period": 4,
+        "group": 4,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-23",
+      "label": "Vanadium",
+      "symbol": "V",
+      "number": 23,
+      "description": "Vanadium (V) · atomic number 23 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "V",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/23",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 23,
+        "period": 4,
+        "group": 5,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-24",
+      "label": "Chromium",
+      "symbol": "Cr",
+      "number": 24,
+      "description": "Chromium (Cr) · atomic number 24 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Cr",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/24",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 24,
+        "period": 4,
+        "group": 6,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-25",
+      "label": "Manganese",
+      "symbol": "Mn",
+      "number": 25,
+      "description": "Manganese (Mn) · atomic number 25 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Mn",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/25",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 25,
+        "period": 4,
+        "group": 7,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-26",
+      "label": "Iron",
+      "symbol": "Fe",
+      "number": 26,
+      "description": "Iron (Fe) · atomic number 26 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Fe",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/26",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 26,
+        "period": 4,
+        "group": 8,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-27",
+      "label": "Cobalt",
+      "symbol": "Co",
+      "number": 27,
+      "description": "Cobalt (Co) · atomic number 27 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Co",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 27,
+        "period": 4,
+        "group": 9,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-28",
+      "label": "Nickel",
+      "symbol": "Ni",
+      "number": 28,
+      "description": "Nickel (Ni) · atomic number 28 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ni",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/28",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 28,
+        "period": 4,
+        "group": 10,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-29",
+      "label": "Copper",
+      "symbol": "Cu",
+      "number": 29,
+      "description": "Copper (Cu) · atomic number 29 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Cu",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/29",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 29,
+        "period": 4,
+        "group": 11,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-30",
+      "label": "Zinc",
+      "symbol": "Zn",
+      "number": 30,
+      "description": "Zinc (Zn) · atomic number 30 · period 4. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Zn",
+        "period-4",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/30",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 30,
+        "period": 4,
+        "group": 12,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 4,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-31",
+      "label": "Gallium",
+      "symbol": "Ga",
+      "number": 31,
+      "description": "Gallium (Ga) · atomic number 31 · period 4. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Ga",
+        "period-4",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/31",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 31,
+        "period": 4,
+        "group": 13,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 4,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-32",
+      "label": "Germanium",
+      "symbol": "Ge",
+      "number": 32,
+      "description": "Germanium (Ge) · atomic number 32 · period 4. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "Ge",
+        "period-4",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 4,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/32",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 32,
+        "period": 4,
+        "group": 14,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 4,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-33",
+      "label": "Arsenic",
+      "symbol": "As",
+      "number": 33,
+      "description": "Arsenic (As) · atomic number 33 · period 4. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "As",
+        "period-4",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 4,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/33",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 33,
+        "period": 4,
+        "group": 15,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 4,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-34",
+      "label": "Selenium",
+      "symbol": "Se",
+      "number": 34,
+      "description": "Selenium (Se) · atomic number 34 · period 4. Reactive nonmetals.",
+      "categoryIds": [
+        "reactive-nonmetal"
+      ],
+      "tags": [
+        "Se",
+        "period-4",
+        "p",
+        "reactive-nonmetal"
+      ],
+      "position": {
+        "row": 4,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#6dbda7"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/34",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 34,
+        "period": 4,
+        "group": 16,
+        "block": "p",
+        "series": "reactive-nonmetal",
+        "tableRow": 4,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-35",
+      "label": "Bromine",
+      "symbol": "Br",
+      "number": 35,
+      "description": "Bromine (Br) · atomic number 35 · period 4. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "Br",
+        "period-4",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 4,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/35",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 35,
+        "period": 4,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 4,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-36",
+      "label": "Krypton",
+      "symbol": "Kr",
+      "number": 36,
+      "description": "Krypton (Kr) · atomic number 36 · period 4. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Kr",
+        "period-4",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 4,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/36",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 36,
+        "period": 4,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 4,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-37",
+      "label": "Rubidium",
+      "symbol": "Rb",
+      "number": 37,
+      "description": "Rubidium (Rb) · atomic number 37 · period 5. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "Rb",
+        "period-5",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/37",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 37,
+        "period": 5,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 5,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-38",
+      "label": "Strontium",
+      "symbol": "Sr",
+      "number": 38,
+      "description": "Strontium (Sr) · atomic number 38 · period 5. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Sr",
+        "period-5",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 5,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/38",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 38,
+        "period": 5,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 5,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-39",
+      "label": "Yttrium",
+      "symbol": "Y",
+      "number": 39,
+      "description": "Yttrium (Y) · atomic number 39 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Y",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 3
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/39",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 39,
+        "period": 5,
+        "group": 3,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 3
+      }
+    },
+    {
+      "id": "element-40",
+      "label": "Zirconium",
+      "symbol": "Zr",
+      "number": 40,
+      "description": "Zirconium (Zr) · atomic number 40 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Zr",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/40",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 40,
+        "period": 5,
+        "group": 4,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-41",
+      "label": "Niobium",
+      "symbol": "Nb",
+      "number": 41,
+      "description": "Niobium (Nb) · atomic number 41 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Nb",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/41",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 41,
+        "period": 5,
+        "group": 5,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-42",
+      "label": "Molybdenum",
+      "symbol": "Mo",
+      "number": 42,
+      "description": "Molybdenum (Mo) · atomic number 42 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Mo",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/42",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 42,
+        "period": 5,
+        "group": 6,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-43",
+      "label": "Technetium",
+      "symbol": "Tc",
+      "number": 43,
+      "description": "Technetium (Tc) · atomic number 43 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Tc",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/43",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 43,
+        "period": 5,
+        "group": 7,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-44",
+      "label": "Ruthenium",
+      "symbol": "Ru",
+      "number": 44,
+      "description": "Ruthenium (Ru) · atomic number 44 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ru",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/44",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 44,
+        "period": 5,
+        "group": 8,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-45",
+      "label": "Rhodium",
+      "symbol": "Rh",
+      "number": 45,
+      "description": "Rhodium (Rh) · atomic number 45 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Rh",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/45",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 45,
+        "period": 5,
+        "group": 9,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-46",
+      "label": "Palladium",
+      "symbol": "Pd",
+      "number": 46,
+      "description": "Palladium (Pd) · atomic number 46 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Pd",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 46,
+        "period": 5,
+        "group": 10,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-47",
+      "label": "Silver",
+      "symbol": "Ag",
+      "number": 47,
+      "description": "Silver (Ag) · atomic number 47 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ag",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/47",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 47,
+        "period": 5,
+        "group": 11,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-48",
+      "label": "Cadmium",
+      "symbol": "Cd",
+      "number": 48,
+      "description": "Cadmium (Cd) · atomic number 48 · period 5. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Cd",
+        "period-5",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/48",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 48,
+        "period": 5,
+        "group": 12,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 5,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-49",
+      "label": "Indium",
+      "symbol": "In",
+      "number": 49,
+      "description": "Indium (In) · atomic number 49 · period 5. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "In",
+        "period-5",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/49",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 49,
+        "period": 5,
+        "group": 13,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 5,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-50",
+      "label": "Tin",
+      "symbol": "Sn",
+      "number": 50,
+      "description": "Tin (Sn) · atomic number 50 · period 5. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Sn",
+        "period-5",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 5,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/50",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 50,
+        "period": 5,
+        "group": 14,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 5,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-51",
+      "label": "Antimony",
+      "symbol": "Sb",
+      "number": 51,
+      "description": "Antimony (Sb) · atomic number 51 · period 5. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "Sb",
+        "period-5",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 5,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/51",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 51,
+        "period": 5,
+        "group": 15,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 5,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-52",
+      "label": "Tellurium",
+      "symbol": "Te",
+      "number": 52,
+      "description": "Tellurium (Te) · atomic number 52 · period 5. Metalloids.",
+      "categoryIds": [
+        "metalloid"
+      ],
+      "tags": [
+        "Te",
+        "period-5",
+        "p",
+        "metalloid"
+      ],
+      "position": {
+        "row": 5,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#8ca85f"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/52",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 52,
+        "period": 5,
+        "group": 16,
+        "block": "p",
+        "series": "metalloid",
+        "tableRow": 5,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-53",
+      "label": "Iodine",
+      "symbol": "I",
+      "number": 53,
+      "description": "Iodine (I) · atomic number 53 · period 5. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "I",
+        "period-5",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 5,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/53",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 53,
+        "period": 5,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 5,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-54",
+      "label": "Xenon",
+      "symbol": "Xe",
+      "number": 54,
+      "description": "Xenon (Xe) · atomic number 54 · period 5. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Xe",
+        "period-5",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 5,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/54",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 54,
+        "period": 5,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 5,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-55",
+      "label": "Caesium",
+      "symbol": "Cs",
+      "number": 55,
+      "description": "Caesium (Cs) · atomic number 55 · period 6. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "Cs",
+        "period-6",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/55",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 55,
+        "period": 6,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 6,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-56",
+      "label": "Barium",
+      "symbol": "Ba",
+      "number": 56,
+      "description": "Barium (Ba) · atomic number 56 · period 6. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Ba",
+        "period-6",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 6,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/56",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 56,
+        "period": 6,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 6,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-57",
+      "label": "Lanthanum",
+      "symbol": "La",
+      "number": 57,
+      "description": "Lanthanum (La) · atomic number 57 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "La",
+        "period-6",
+        "d",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 6,
+        "column": 3
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/57",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 57,
+        "period": 6,
+        "group": 3,
+        "block": "d",
+        "series": "lanthanoid",
+        "tableRow": 6,
+        "tableColumn": 3
+      }
+    },
+    {
+      "id": "element-58",
+      "label": "Cerium",
+      "symbol": "Ce",
+      "number": 58,
+      "description": "Cerium (Ce) · atomic number 58 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Ce",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/58",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 58,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-59",
+      "label": "Praseodymium",
+      "symbol": "Pr",
+      "number": 59,
+      "description": "Praseodymium (Pr) · atomic number 59 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Pr",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/59",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 59,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-60",
+      "label": "Neodymium",
+      "symbol": "Nd",
+      "number": 60,
+      "description": "Neodymium (Nd) · atomic number 60 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Nd",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/60",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 60,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-61",
+      "label": "Promethium",
+      "symbol": "Pm",
+      "number": 61,
+      "description": "Promethium (Pm) · atomic number 61 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Pm",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/61",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 61,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-62",
+      "label": "Samarium",
+      "symbol": "Sm",
+      "number": 62,
+      "description": "Samarium (Sm) · atomic number 62 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Sm",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/62",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 62,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-63",
+      "label": "Europium",
+      "symbol": "Eu",
+      "number": 63,
+      "description": "Europium (Eu) · atomic number 63 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Eu",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/63",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 63,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-64",
+      "label": "Gadolinium",
+      "symbol": "Gd",
+      "number": 64,
+      "description": "Gadolinium (Gd) · atomic number 64 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Gd",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/64",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 64,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-65",
+      "label": "Terbium",
+      "symbol": "Tb",
+      "number": 65,
+      "description": "Terbium (Tb) · atomic number 65 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Tb",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/65",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 65,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-66",
+      "label": "Dysprosium",
+      "symbol": "Dy",
+      "number": 66,
+      "description": "Dysprosium (Dy) · atomic number 66 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Dy",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/66",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 66,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-67",
+      "label": "Holmium",
+      "symbol": "Ho",
+      "number": 67,
+      "description": "Holmium (Ho) · atomic number 67 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Ho",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/67",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 67,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-68",
+      "label": "Erbium",
+      "symbol": "Er",
+      "number": 68,
+      "description": "Erbium (Er) · atomic number 68 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Er",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/68",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 68,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-69",
+      "label": "Thulium",
+      "symbol": "Tm",
+      "number": 69,
+      "description": "Thulium (Tm) · atomic number 69 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Tm",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/69",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 69,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-70",
+      "label": "Ytterbium",
+      "symbol": "Yb",
+      "number": 70,
+      "description": "Ytterbium (Yb) · atomic number 70 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Yb",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/70",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 70,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-71",
+      "label": "Lutetium",
+      "symbol": "Lu",
+      "number": 71,
+      "description": "Lutetium (Lu) · atomic number 71 · period 6. Lanthanoids.",
+      "categoryIds": [
+        "lanthanoid"
+      ],
+      "tags": [
+        "Lu",
+        "period-6",
+        "f",
+        "lanthanoid"
+      ],
+      "position": {
+        "row": 8,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#d19bc0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/71",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 71,
+        "period": 6,
+        "group": null,
+        "block": "f",
+        "series": "lanthanoid",
+        "tableRow": 8,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-72",
+      "label": "Hafnium",
+      "symbol": "Hf",
+      "number": 72,
+      "description": "Hafnium (Hf) · atomic number 72 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Hf",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/72",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 72,
+        "period": 6,
+        "group": 4,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-73",
+      "label": "Tantalum",
+      "symbol": "Ta",
+      "number": 73,
+      "description": "Tantalum (Ta) · atomic number 73 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ta",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/73",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 73,
+        "period": 6,
+        "group": 5,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-74",
+      "label": "Tungsten",
+      "symbol": "W",
+      "number": 74,
+      "description": "Tungsten (W) · atomic number 74 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "W",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/74",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 74,
+        "period": 6,
+        "group": 6,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-75",
+      "label": "Rhenium",
+      "symbol": "Re",
+      "number": 75,
+      "description": "Rhenium (Re) · atomic number 75 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Re",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/75",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 75,
+        "period": 6,
+        "group": 7,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-76",
+      "label": "Osmium",
+      "symbol": "Os",
+      "number": 76,
+      "description": "Osmium (Os) · atomic number 76 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Os",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/76",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 76,
+        "period": 6,
+        "group": 8,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-77",
+      "label": "Iridium",
+      "symbol": "Ir",
+      "number": 77,
+      "description": "Iridium (Ir) · atomic number 77 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ir",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/77",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 77,
+        "period": 6,
+        "group": 9,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-78",
+      "label": "Platinum",
+      "symbol": "Pt",
+      "number": 78,
+      "description": "Platinum (Pt) · atomic number 78 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Pt",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/78",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 78,
+        "period": 6,
+        "group": 10,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-79",
+      "label": "Gold",
+      "symbol": "Au",
+      "number": 79,
+      "description": "Gold (Au) · atomic number 79 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Au",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/79",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 79,
+        "period": 6,
+        "group": 11,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-80",
+      "label": "Mercury",
+      "symbol": "Hg",
+      "number": 80,
+      "description": "Mercury (Hg) · atomic number 80 · period 6. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Hg",
+        "period-6",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/80",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 80,
+        "period": 6,
+        "group": 12,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 6,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-81",
+      "label": "Thallium",
+      "symbol": "Tl",
+      "number": 81,
+      "description": "Thallium (Tl) · atomic number 81 · period 6. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Tl",
+        "period-6",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/81",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 81,
+        "period": 6,
+        "group": 13,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 6,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-82",
+      "label": "Lead",
+      "symbol": "Pb",
+      "number": 82,
+      "description": "Lead (Pb) · atomic number 82 · period 6. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Pb",
+        "period-6",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/82",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 82,
+        "period": 6,
+        "group": 14,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 6,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-83",
+      "label": "Bismuth",
+      "symbol": "Bi",
+      "number": 83,
+      "description": "Bismuth (Bi) · atomic number 83 · period 6. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Bi",
+        "period-6",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/83",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 83,
+        "period": 6,
+        "group": 15,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 6,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-84",
+      "label": "Polonium",
+      "symbol": "Po",
+      "number": 84,
+      "description": "Polonium (Po) · atomic number 84 · period 6. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Po",
+        "period-6",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 6,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/84",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 84,
+        "period": 6,
+        "group": 16,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 6,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-85",
+      "label": "Astatine",
+      "symbol": "At",
+      "number": 85,
+      "description": "Astatine (At) · atomic number 85 · period 6. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "At",
+        "period-6",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 6,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/85",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 85,
+        "period": 6,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 6,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-86",
+      "label": "Radon",
+      "symbol": "Rn",
+      "number": 86,
+      "description": "Radon (Rn) · atomic number 86 · period 6. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Rn",
+        "period-6",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 6,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/86",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 86,
+        "period": 6,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 6,
+        "tableColumn": 18
+      }
+    },
+    {
+      "id": "element-87",
+      "label": "Francium",
+      "symbol": "Fr",
+      "number": 87,
+      "description": "Francium (Fr) · atomic number 87 · period 7. Alkali metals.",
+      "categoryIds": [
+        "alkali-metal"
+      ],
+      "tags": [
+        "Fr",
+        "period-7",
+        "s",
+        "alkali-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 1
+      },
+      "visual": {
+        "accent": "#e4866b"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/87",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 87,
+        "period": 7,
+        "group": 1,
+        "block": "s",
+        "series": "alkali-metal",
+        "tableRow": 7,
+        "tableColumn": 1
+      }
+    },
+    {
+      "id": "element-88",
+      "label": "Radium",
+      "symbol": "Ra",
+      "number": 88,
+      "description": "Radium (Ra) · atomic number 88 · period 7. Alkaline earth metals.",
+      "categoryIds": [
+        "alkaline-earth"
+      ],
+      "tags": [
+        "Ra",
+        "period-7",
+        "s",
+        "alkaline-earth"
+      ],
+      "position": {
+        "row": 7,
+        "column": 2
+      },
+      "visual": {
+        "accent": "#ddac65"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/88",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 88,
+        "period": 7,
+        "group": 2,
+        "block": "s",
+        "series": "alkaline-earth",
+        "tableRow": 7,
+        "tableColumn": 2
+      }
+    },
+    {
+      "id": "element-89",
+      "label": "Actinium",
+      "symbol": "Ac",
+      "number": 89,
+      "description": "Actinium (Ac) · atomic number 89 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Ac",
+        "period-7",
+        "d",
+        "actinoid"
+      ],
+      "position": {
+        "row": 7,
+        "column": 3
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/89",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 89,
+        "period": 7,
+        "group": 3,
+        "block": "d",
+        "series": "actinoid",
+        "tableRow": 7,
+        "tableColumn": 3
+      }
+    },
+    {
+      "id": "element-90",
+      "label": "Thorium",
+      "symbol": "Th",
+      "number": 90,
+      "description": "Thorium (Th) · atomic number 90 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Th",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/90",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 90,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-91",
+      "label": "Protactinium",
+      "symbol": "Pa",
+      "number": 91,
+      "description": "Protactinium (Pa) · atomic number 91 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Pa",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/91",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 91,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-92",
+      "label": "Uranium",
+      "symbol": "U",
+      "number": 92,
+      "description": "Uranium (U) · atomic number 92 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "U",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/92",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 92,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-93",
+      "label": "Neptunium",
+      "symbol": "Np",
+      "number": 93,
+      "description": "Neptunium (Np) · atomic number 93 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Np",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/93",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 93,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-94",
+      "label": "Plutonium",
+      "symbol": "Pu",
+      "number": 94,
+      "description": "Plutonium (Pu) · atomic number 94 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Pu",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/94",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 94,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-95",
+      "label": "Americium",
+      "symbol": "Am",
+      "number": 95,
+      "description": "Americium (Am) · atomic number 95 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Am",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/95",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 95,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-96",
+      "label": "Curium",
+      "symbol": "Cm",
+      "number": 96,
+      "description": "Curium (Cm) · atomic number 96 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Cm",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/96",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 96,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-97",
+      "label": "Berkelium",
+      "symbol": "Bk",
+      "number": 97,
+      "description": "Berkelium (Bk) · atomic number 97 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Bk",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/97",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 97,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-98",
+      "label": "Californium",
+      "symbol": "Cf",
+      "number": 98,
+      "description": "Californium (Cf) · atomic number 98 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Cf",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/98",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 98,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-99",
+      "label": "Einsteinium",
+      "symbol": "Es",
+      "number": 99,
+      "description": "Einsteinium (Es) · atomic number 99 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Es",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/99",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 99,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-100",
+      "label": "Fermium",
+      "symbol": "Fm",
+      "number": 100,
+      "description": "Fermium (Fm) · atomic number 100 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Fm",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/100",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 100,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-101",
+      "label": "Mendelevium",
+      "symbol": "Md",
+      "number": 101,
+      "description": "Mendelevium (Md) · atomic number 101 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Md",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/101",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 101,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-102",
+      "label": "Nobelium",
+      "symbol": "No",
+      "number": 102,
+      "description": "Nobelium (No) · atomic number 102 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "No",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/102",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 102,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-103",
+      "label": "Lawrencium",
+      "symbol": "Lr",
+      "number": 103,
+      "description": "Lawrencium (Lr) · atomic number 103 · period 7. Actinoids.",
+      "categoryIds": [
+        "actinoid"
+      ],
+      "tags": [
+        "Lr",
+        "period-7",
+        "f",
+        "actinoid"
+      ],
+      "position": {
+        "row": 9,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#d9a276"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/103",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 103,
+        "period": 7,
+        "group": null,
+        "block": "f",
+        "series": "actinoid",
+        "tableRow": 9,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-104",
+      "label": "Rutherfordium",
+      "symbol": "Rf",
+      "number": 104,
+      "description": "Rutherfordium (Rf) · atomic number 104 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Rf",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 4
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/104",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 104,
+        "period": 7,
+        "group": 4,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 4
+      }
+    },
+    {
+      "id": "element-105",
+      "label": "Dubnium",
+      "symbol": "Db",
+      "number": 105,
+      "description": "Dubnium (Db) · atomic number 105 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Db",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 5
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/105",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 105,
+        "period": 7,
+        "group": 5,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 5
+      }
+    },
+    {
+      "id": "element-106",
+      "label": "Seaborgium",
+      "symbol": "Sg",
+      "number": 106,
+      "description": "Seaborgium (Sg) · atomic number 106 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Sg",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 6
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/106",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 106,
+        "period": 7,
+        "group": 6,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 6
+      }
+    },
+    {
+      "id": "element-107",
+      "label": "Bohrium",
+      "symbol": "Bh",
+      "number": 107,
+      "description": "Bohrium (Bh) · atomic number 107 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Bh",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 7
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/107",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 107,
+        "period": 7,
+        "group": 7,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 7
+      }
+    },
+    {
+      "id": "element-108",
+      "label": "Hassium",
+      "symbol": "Hs",
+      "number": 108,
+      "description": "Hassium (Hs) · atomic number 108 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Hs",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 8
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/108",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 108,
+        "period": 7,
+        "group": 8,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 8
+      }
+    },
+    {
+      "id": "element-109",
+      "label": "Meitnerium",
+      "symbol": "Mt",
+      "number": 109,
+      "description": "Meitnerium (Mt) · atomic number 109 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Mt",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 9
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/109",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 109,
+        "period": 7,
+        "group": 9,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 9
+      }
+    },
+    {
+      "id": "element-110",
+      "label": "Darmstadtium",
+      "symbol": "Ds",
+      "number": 110,
+      "description": "Darmstadtium (Ds) · atomic number 110 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Ds",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 10
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/110",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 110,
+        "period": 7,
+        "group": 10,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 10
+      }
+    },
+    {
+      "id": "element-111",
+      "label": "Roentgenium",
+      "symbol": "Rg",
+      "number": 111,
+      "description": "Roentgenium (Rg) · atomic number 111 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Rg",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 11
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/111",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 111,
+        "period": 7,
+        "group": 11,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 11
+      }
+    },
+    {
+      "id": "element-112",
+      "label": "Copernicium",
+      "symbol": "Cn",
+      "number": 112,
+      "description": "Copernicium (Cn) · atomic number 112 · period 7. Transition metals.",
+      "categoryIds": [
+        "transition-metal"
+      ],
+      "tags": [
+        "Cn",
+        "period-7",
+        "d",
+        "transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 12
+      },
+      "visual": {
+        "accent": "#7b98e0"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/112",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 112,
+        "period": 7,
+        "group": 12,
+        "block": "d",
+        "series": "transition-metal",
+        "tableRow": 7,
+        "tableColumn": 12
+      }
+    },
+    {
+      "id": "element-113",
+      "label": "Nihonium",
+      "symbol": "Nh",
+      "number": 113,
+      "description": "Nihonium (Nh) · atomic number 113 · period 7. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Nh",
+        "period-7",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 13
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/113",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 113,
+        "period": 7,
+        "group": 13,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 7,
+        "tableColumn": 13
+      }
+    },
+    {
+      "id": "element-114",
+      "label": "Flerovium",
+      "symbol": "Fl",
+      "number": 114,
+      "description": "Flerovium (Fl) · atomic number 114 · period 7. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Fl",
+        "period-7",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 14
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/114",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 114,
+        "period": 7,
+        "group": 14,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 7,
+        "tableColumn": 14
+      }
+    },
+    {
+      "id": "element-115",
+      "label": "Moscovium",
+      "symbol": "Mc",
+      "number": 115,
+      "description": "Moscovium (Mc) · atomic number 115 · period 7. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Mc",
+        "period-7",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 15
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/115",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 115,
+        "period": 7,
+        "group": 15,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 7,
+        "tableColumn": 15
+      }
+    },
+    {
+      "id": "element-116",
+      "label": "Livermorium",
+      "symbol": "Lv",
+      "number": 116,
+      "description": "Livermorium (Lv) · atomic number 116 · period 7. Post-transition metals.",
+      "categoryIds": [
+        "post-transition-metal"
+      ],
+      "tags": [
+        "Lv",
+        "period-7",
+        "p",
+        "post-transition-metal"
+      ],
+      "position": {
+        "row": 7,
+        "column": 16
+      },
+      "visual": {
+        "accent": "#66afad"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/116",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 116,
+        "period": 7,
+        "group": 16,
+        "block": "p",
+        "series": "post-transition-metal",
+        "tableRow": 7,
+        "tableColumn": 16
+      }
+    },
+    {
+      "id": "element-117",
+      "label": "Tennessine",
+      "symbol": "Ts",
+      "number": 117,
+      "description": "Tennessine (Ts) · atomic number 117 · period 7. Halogens.",
+      "categoryIds": [
+        "halogen"
+      ],
+      "tags": [
+        "Ts",
+        "period-7",
+        "p",
+        "halogen"
+      ],
+      "position": {
+        "row": 7,
+        "column": 17
+      },
+      "visual": {
+        "accent": "#b989df"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/117",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 117,
+        "period": 7,
+        "group": 17,
+        "block": "p",
+        "series": "halogen",
+        "tableRow": 7,
+        "tableColumn": 17
+      }
+    },
+    {
+      "id": "element-118",
+      "label": "Oganesson",
+      "symbol": "Og",
+      "number": 118,
+      "description": "Oganesson (Og) · atomic number 118 · period 7. Noble gases.",
+      "categoryIds": [
+        "noble-gas"
+      ],
+      "tags": [
+        "Og",
+        "period-7",
+        "p",
+        "noble-gas"
+      ],
+      "position": {
+        "row": 7,
+        "column": 18
+      },
+      "visual": {
+        "accent": "#ad8fdd"
+      },
+      "links": [
+        {
+          "id": "pubchem",
+          "label": "PubChem element profile",
+          "href": "https://pubchem.ncbi.nlm.nih.gov/element/118",
+          "external": true
+        }
+      ],
+      "metadata": {
+        "atomicNumber": 118,
+        "period": 7,
+        "group": 18,
+        "block": "p",
+        "series": "noble-gas",
+        "tableRow": 7,
+        "tableColumn": 18
+      }
+    }
+  ],
+  "metadata": {
+    "preset": "chemistry",
+    "version": "1.0.0",
+    "source": "data/chemistry/elements-source.json",
+    "namingReference": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+    "arrangement": "18-column, 9 visual rows. La/Ac occupy group 3 in periods 6/7; Ce–Lu and Th–Lr occupy detached rows. No duplicate element tiles.",
+    "classificationNote": "Family labels are illustrative display groupings, not official IUPAC classifications. Group 3 placement is an explicitly chosen convention.",
+    "usesImplicitCoreDefault": false
+  }
+}

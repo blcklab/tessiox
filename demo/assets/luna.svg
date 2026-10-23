@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<defs><linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efe4ff"/><stop offset=".5" stop-color="#b69cf9"/><stop offset="1" stop-color="#7350c5"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<ellipse cx="96" cy="147" rx="57" ry="13" fill="#9573ee" opacity=".14" filter="url(#blur)"/>
+<path d="M140 35a70 70 0 1 0 12 116 70 70 0 0 1-12-116Z" fill="url(#moon)" stroke="#aa8ded" stroke-width="1.4"/>
+<circle cx="141" cy="55" r="4" fill="#e7d9ff"/><path d="m39 52 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#b8a3f5"/><path d="m154 89 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#d8c6ff"/><circle cx="56" cy="121" r="2.8" fill="#eadcff"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#0b1020"/>
+  <rect x="38" y="38" width="1124" height="684" rx="26" fill="#111827" stroke="#27324a"/>
+  <rect x="70" y="76" width="1060" height="52" rx="13" fill="#171f33"/>
+  <text x="96" y="109" font-family="monospace" font-size="18" fill="#c4b5fd">atlas://project/demo</text>
+  <text x="86" y="190" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Build graph</text>
+  <text x="86" y="224" font-family="Arial, sans-serif" font-size="16" fill="#94a3b8">Sample detail screenshot · not a real BLCK LAB product.</text>
+  <g stroke="#4b5563" stroke-width="3" fill="none">
+    <path d="M218 346 L420 286 L608 372 L820 276 L1004 354"/>
+    <path d="M218 346 L390 492 L608 372 L742 514 L1004 354"/>
+  </g>
+  <g fill="#8b5cf6"><circle cx="218" cy="346" r="24"/><circle cx="420" cy="286" r="24"/><circle cx="608" cy="372" r="24"/><circle cx="820" cy="276" r="24"/><circle cx="1004" cy="354" r="24"/></g>
+  <g fill="#38bdf8"><circle cx="390" cy="492" r="20"/><circle cx="742" cy="514" r="20"/></g>
+  <g font-family="monospace" font-size="14" fill="#cbd5e1"><text x="187" y="398">core</text><text x="390" y="260">ui</text><text x="575" y="424">api</text><text x="792" y="250">render</text><text x="975" y="406">ship</text></g>
+  <rect x="86" y="612" width="1028" height="54" rx="12" fill="#171f33"/>
+  <text x="108" y="646" font-family="monospace" font-size="15" fill="#86efac">✓ demo pipeline complete</text>
+</svg>

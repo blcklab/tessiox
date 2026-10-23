@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tessiox — Animated identity tiles</title>
+<link rel="stylesheet" href="../dist/dom/style.css">
+<style>
+body{margin:0;min-height:100vh;background:#f5f6fb;color:#1c2033;font:14px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:60px 24px}
+h1{font-size:clamp(26px,4vw,48px);line-height:1.1;letter-spacing:-.05em;margin:10px 0 12px}
+p{max-width:65ch;color:#747c91}
+.eyebrow{font-size:10px;letter-spacing:.18em;color:#866bf0;font-weight:700;text-transform:uppercase}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0}
+.actions button{cursor:pointer;padding:9px 14px;border:1px solid #d6dae8;border-radius:12px;background:#fff;color:#38415b;font:inherit}
+.actions button:hover{border-color:#997bf2}
+.note{font-size:12px;margin-top:24px}
+</style></head><body><main>
+<span class="eyebrow">Tessiox · Vanilla JS/TypeScript</span>
+<h1>Make an identity feel alive.</h1>
+<p>Our subtle Luna animation stays behind the acronym. Control each tile individually, or change every GIF at once. Reduced-motion settings are respected by default.</p>
+<div class="actions"><button id="pause">Pause all</button><button id="play">Play all</button><button id="auto">Follow system</button><button id="half">0.5× speed</button><button id="double">2× speed</button></div>
+<div id="tiles"></div><p id="selection" class="note">Choose a tile to preview its identity.</p>
+</main><script type="module">
+import {createTessioxTiles} from '../dist/dom/index.js';
+const src='./assets/luna-animated.gif';
+const items=[
+{id:'luna',label:'Luna',symbol:'Lu',number:7,visual:{variant:'illustrated',material:'glass',backgroundImage:{src,opacity:.17,fit:'contain'},typography:{symbol:{fontSize:'2.4rem',fontWeight:800,color:'#8e6af0'}}}},
+{id:'moon',label:'Moon icon',symbol:'Mo',number:8,visual:{material:'glass',foregroundImage:{src,opacity:.92},text:{showSymbol:true},typography:{symbol:{fontWeight:800,color:'#846bef'}}}},
+{id:'layer',label:'Layered Luna',symbol:'Ly',number:9,visual:{variant:'illustrated',layers:[{kind:'image',src,opacity:.25},{kind:'symbol',text:'Ly'}]}},
+{id:'paused',label:'Starts paused',symbol:'St',number:10,visual:{variant:'illustrated',backgroundImage:{src,opacity:.22,animation:{mode:'pause',controls:true}}}},
+];
+const grid=createTessioxTiles('#tiles',{items,theme:'premium-glass',tile:{minSizePx:150},layoutOptions:{columns:4},animation:{controls:true,mode:'auto',speed:1},onEvent:event=>{if(event.type==='select')document.querySelector('#selection').textContent=`Selected: ${event.item?.label??'none'}`}});
+window.demo=grid;
+document.querySelector('#pause').onclick=()=>grid.setAnimationPlayback('pause');
+document.querySelector('#play').onclick=()=>grid.setAnimationPlayback('play');
+document.querySelector('#auto').onclick=()=>grid.setAnimationPlayback('auto');
+document.querySelector('#half').onclick=()=>grid.setAnimationSpeed(.5);
+document.querySelector('#double').onclick=()=>grid.setAnimationSpeed(2);
+</script></body></html>

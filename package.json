@@ -1,0 +1,71 @@
+{
+  "name": "@blcklab/tessiox",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Data-driven visual collection and periodic-style tile engine for Vanilla JavaScript and TypeScript",
+  "scripts": {
+    "check": "npm run typecheck && npm run verify:contract && npm run verify:chemistry && npm test && npm run verify:runtime && npm run verify:dom && npm run verify:package && npm run verify:consumer",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "verify:contract": "node scripts/verify-m0.mjs",
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-style.mjs",
+    "verify:runtime": "node scripts/verify-runtime.mjs",
+    "verify:dom": "node scripts/verify-dom.mjs",
+    "demo": "npm run build && python3 -m http.server 4173",
+    "verify:chemistry": "node scripts/build-chemistry.mjs --check",
+    "preset:chemistry:build": "node scripts/build-chemistry.mjs",
+    "verify:package": "node scripts/verify-package.mjs",
+    "verify:consumer": "node scripts/verify-consumer.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "sideEffects": [
+    "./dist/dom/style.css"
+  ],
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./dom": {
+      "types": "./dist/dom/index.d.ts",
+      "import": "./dist/dom/index.js"
+    },
+    "./style.css": "./dist/dom/style.css",
+    "./presets/chemistry": "./presets/chemistry/collection.json",
+    "./presets/chemistry.json": "./presets/chemistry/collection.json",
+    "./schema/collection.v1.json": "./schema/collection.v1.schema.json"
+  },
+  "files": [
+    "dist",
+    "presets/chemistry/collection.json",
+    "schema/collection.v1.schema.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tessiox",
+    "typescript",
+    "vanilla",
+    "grid",
+    "collection",
+    "periodic-table",
+    "tiles",
+    "glassmorphism",
+    "data-driven"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blcklab/tessiox.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

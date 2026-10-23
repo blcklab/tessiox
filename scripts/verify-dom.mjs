@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { readFile, stat } from 'node:fs/promises';
+const entry = await import('../dist/dom/index.js');
+assert.equal(typeof entry.createElementGrid, 'function');
+assert.equal(typeof entry.VanillaElementGrid, 'function');
+const css = await readFile(new URL('../dist/dom/style.css', import.meta.url), 'utf8');
+assert.match(css, /\.eg \.(eg-grid|eg-tile)/);
+assert.match(css, /prefers-reduced-motion/);
+assert.match(css, /backdrop-filter/);
+assert.ok((await stat(new URL('../demo/index.html', import.meta.url))).size > 0);
+const source = await readFile(new URL('../src/dom/index.ts', import.meta.url), 'utf8');
+assert.doesNotMatch(source, /\.innerHTML\s*=/);
+assert.match(source, /ResizeObserver/);
+assert.match(source, /aria-label/);
+assert.match(source, /aria-pressed/);
+console.log('M2 DOM distribution + CSS + framework-free import checks passed.');

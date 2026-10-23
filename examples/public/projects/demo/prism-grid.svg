@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#fff"/>
+  <text x="72" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Prism Demo · grid view</text>
+  <text x="72" y="126" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Sample media for portfolio interaction testing.</text>
+  <g transform="translate(72,170)">
+    <g fill="#f8fafc" stroke="#e2e8f0">
+      <rect width="250" height="210" rx="18"/><rect x="270" width="250" height="210" rx="18"/><rect x="540" width="250" height="210" rx="18"/><rect x="810" width="250" height="210" rx="18"/>
+      <rect y="230" width="250" height="210" rx="18"/><rect x="270" y="230" width="250" height="210" rx="18"/><rect x="540" y="230" width="250" height="210" rx="18"/><rect x="810" y="230" width="250" height="210" rx="18"/>
+    </g>
+    <g font-family="Arial, sans-serif" fill="#111827">
+      <text x="24" y="42" font-size="12">01</text><text x="24" y="112" font-size="50" font-weight="700" fill="#8b5cf6">Px</text><text x="24" y="174" font-size="16" font-weight="700">Pixel</text>
+      <text x="294" y="42" font-size="12">02</text><text x="294" y="112" font-size="50" font-weight="700" fill="#3b82f6">Ax</text><text x="294" y="174" font-size="16" font-weight="700">Axis</text>
+      <text x="564" y="42" font-size="12">03</text><text x="564" y="112" font-size="50" font-weight="700" fill="#06b6d4">Gl</text><text x="564" y="174" font-size="16" font-weight="700">Glyph</text>
+      <text x="834" y="42" font-size="12">04</text><text x="834" y="112" font-size="50" font-weight="700" fill="#f59e0b">Or</text><text x="834" y="174" font-size="16" font-weight="700">Orbit</text>
+      <text x="24" y="272" font-size="12">05</text><text x="24" y="342" font-size="50" font-weight="700" fill="#111827">Fg</text><text x="24" y="404" font-size="16" font-weight="700">Forge</text>
+      <text x="294" y="272" font-size="12">06</text><text x="294" y="342" font-size="50" font-weight="700" fill="#8b5cf6">Lm</text><text x="294" y="404" font-size="16" font-weight="700">Loom</text>
+      <text x="564" y="272" font-size="12">07</text><text x="564" y="342" font-size="50" font-weight="700" fill="#3b82f6">Ry</text><text x="564" y="404" font-size="16" font-weight="700">Relay</text>
+      <text x="834" y="272" font-size="12">08</text><text x="834" y="342" font-size="50" font-weight="700" fill="#06b6d4">Nv</text><text x="834" y="404" font-size="16" font-weight="700">Nova</text>
+    </g>
+  </g>
+</svg>

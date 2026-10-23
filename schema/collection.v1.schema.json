@@ -1,0 +1,1108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BLCKLAB Tessiox CollectionDefinition v1",
+  "description": "Declarative, framework-neutral collection configuration. Runtime callbacks and renderers must be registered separately.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "label",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/category"
+      }
+    },
+    "layout": {
+      "type": "string",
+      "minLength": 1
+    },
+    "layoutOptions": {
+      "$ref": "#/$defs/layoutOptions"
+    },
+    "theme": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "$ref": "#/$defs/themeDefinition"
+        }
+      ]
+    },
+    "tile": {
+      "$ref": "#/$defs/tile"
+    },
+    "browser": {
+      "$ref": "#/$defs/browser"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "animation": {
+      "$ref": "#/$defs/animation"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "position": {
+      "type": "object",
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rowSpan": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "columnSpan": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "region": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layoutOptions": {
+      "type": "object",
+      "properties": {
+        "columns": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "const": "auto"
+            }
+          ]
+        },
+        "rows": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "const": "auto"
+            }
+          ]
+        },
+        "minColumns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxColumns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "flow": {
+          "enum": [
+            "row",
+            "column"
+          ]
+        },
+        "columnGapPx": {
+          "type": "number",
+          "minimum": 0
+        },
+        "rowGapPx": {
+          "type": "number",
+          "minimum": 0
+        },
+        "overflow": {
+          "enum": [
+            "extend",
+            "paginate",
+            "error"
+          ]
+        },
+        "breakpoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/layoutBreakpoint"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "category": {
+      "type": "object",
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "parentId": {
+          "type": "string"
+        },
+        "sortOrder": {
+          "type": "number"
+        },
+        "metadata": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layer": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "image",
+            "symbol",
+            "icon",
+            "shape"
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "anchor": {
+          "enum": [
+            "center",
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "top-left",
+            "top-right",
+            "bottom-left",
+            "bottom-right"
+          ]
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "offset": {
+          "type": "object",
+          "required": [
+            "x",
+            "y"
+          ],
+          "properties": {
+            "x": {
+              "type": "number"
+            },
+            "y": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "rotationDeg": {
+          "type": "number"
+        },
+        "blend": {
+          "enum": [
+            "normal",
+            "multiply",
+            "screen",
+            "overlay",
+            "soft-light"
+          ]
+        },
+        "zIndex": {
+          "type": "number"
+        },
+        "src": {
+          "type": "string"
+        },
+        "fit": {
+          "enum": [
+            "contain",
+            "cover",
+            "fill",
+            "none"
+          ]
+        },
+        "alt": {
+          "type": "string"
+        },
+        "decorative": {
+          "type": "boolean"
+        },
+        "text": {
+          "type": "string"
+        },
+        "fontWeight": {
+          "type": "number"
+        },
+        "name": {
+          "type": "string"
+        },
+        "shape": {
+          "enum": [
+            "circle",
+            "square",
+            "ring",
+            "pill"
+          ]
+        },
+        "color": {
+          "type": "string"
+        },
+        "animated": {
+          "type": "boolean"
+        },
+        "animation": {
+          "$ref": "#/$defs/animation"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "image"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "src"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "icon"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "name"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "shape"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "shape"
+            ]
+          }
+        }
+      ]
+    },
+    "visual": {
+      "type": "object",
+      "properties": {
+        "accent": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        },
+        "material": {
+          "enum": [
+            "inherit",
+            "flat",
+            "soft",
+            "glass",
+            "frosted",
+            "outlined",
+            "elevated"
+          ]
+        },
+        "symbolStrategy": {
+          "type": "string"
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/layer"
+          }
+        },
+        "fallback": {
+          "enum": [
+            "symbol",
+            "placeholder",
+            "hide"
+          ]
+        },
+        "appearance": {
+          "type": "string"
+        },
+        "variant": {
+          "enum": [
+            "classic",
+            "split",
+            "stacked",
+            "symbol-only",
+            "hero",
+            "badge",
+            "illustrated"
+          ]
+        },
+        "split": {
+          "$ref": "#/$defs/tileSplit"
+        },
+        "backgroundImage": {
+          "$ref": "#/$defs/tileImage"
+        },
+        "foregroundImage": {
+          "$ref": "#/$defs/tileImage"
+        },
+        "text": {
+          "$ref": "#/$defs/tileText"
+        },
+        "glass": {
+          "$ref": "#/$defs/tileGlass"
+        },
+        "typography": {
+          "$ref": "#/$defs/tileTypography"
+        }
+      },
+      "additionalProperties": false
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "image",
+            "video",
+            "custom"
+          ]
+        },
+        "src": {
+          "type": "string"
+        },
+        "alt": {
+          "type": "string"
+        },
+        "caption": {
+          "type": "string"
+        },
+        "rendererId": {
+          "type": "string"
+        },
+        "animated": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "link": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "href"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string"
+        },
+        "href": {
+          "type": "string"
+        },
+        "external": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "required": [
+        "id",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string"
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "number": {
+          "type": [
+            "integer",
+            "number",
+            "string"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "position": {
+          "$ref": "#/$defs/position"
+        },
+        "visual": {
+          "$ref": "#/$defs/visual"
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/media"
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "disabled": {
+          "type": "boolean"
+        },
+        "metadata": {},
+        "span": {
+          "$ref": "#/$defs/span"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tile": {
+      "type": "object",
+      "properties": {
+        "minSizePx": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "maxSizePx": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "aspectRatio": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gapPx": {
+          "type": "number",
+          "minimum": 0
+        },
+        "symbolStrategy": {
+          "type": "string"
+        },
+        "appearance": {
+          "enum": [
+            "standard",
+            "logo",
+            "artwork"
+          ]
+        },
+        "imageFallback": {
+          "enum": [
+            "symbol",
+            "placeholder",
+            "hide"
+          ]
+        },
+        "variant": {
+          "enum": [
+            "classic",
+            "split",
+            "stacked",
+            "symbol-only",
+            "hero",
+            "badge",
+            "illustrated"
+          ]
+        },
+        "material": {
+          "enum": [
+            "inherit",
+            "flat",
+            "soft",
+            "glass",
+            "frosted",
+            "outlined",
+            "elevated"
+          ]
+        },
+        "split": {
+          "$ref": "#/$defs/tileSplit"
+        },
+        "backgroundImage": {
+          "$ref": "#/$defs/tileImage"
+        },
+        "foregroundImage": {
+          "$ref": "#/$defs/tileImage"
+        },
+        "text": {
+          "$ref": "#/$defs/tileText"
+        },
+        "glass": {
+          "$ref": "#/$defs/tileGlass"
+        },
+        "typography": {
+          "$ref": "#/$defs/tileTypography"
+        }
+      },
+      "additionalProperties": false
+    },
+    "browser": {
+      "type": "object",
+      "properties": {
+        "searchable": {
+          "type": "boolean"
+        },
+        "categoryFilter": {
+          "type": "boolean"
+        },
+        "pagination": {
+          "enum": [
+            "none",
+            "pages",
+            "virtual"
+          ]
+        },
+        "pageSize": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "allowFullscreen": {
+          "type": "boolean"
+        },
+        "showFeaturedPreview": {
+          "type": "boolean"
+        },
+        "showMediaGallery": {
+          "type": "boolean"
+        },
+        "categoryMode": {
+          "enum": [
+            "single",
+            "multiple"
+          ]
+        },
+        "tagFilter": {
+          "type": "boolean"
+        },
+        "sortable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "glass": {
+      "type": "object",
+      "properties": {
+        "blurPx": {
+          "type": "number"
+        },
+        "saturation": {
+          "type": "number"
+        },
+        "tintOpacity": {
+          "type": "number"
+        },
+        "highlightOpacity": {
+          "type": "number"
+        },
+        "borderOpacity": {
+          "type": "number"
+        },
+        "shadowStrength": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "themeTokens": {
+      "type": "object",
+      "properties": {
+        "fontFamily": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "textMuted": {
+          "type": "string"
+        },
+        "surface": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        },
+        "border": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "radiusPx": {
+          "type": "number"
+        },
+        "gapPx": {
+          "type": "number"
+        },
+        "tileSizePx": {
+          "type": "number"
+        },
+        "motionMs": {
+          "type": "number"
+        },
+        "glass": {
+          "$ref": "#/$defs/glass"
+        }
+      },
+      "additionalProperties": false
+    },
+    "themeDefinition": {
+      "type": "object",
+      "required": [
+        "id",
+        "light"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "extends": {
+          "type": "string"
+        },
+        "light": {
+          "$ref": "#/$defs/themeTokens"
+        },
+        "dark": {
+          "$ref": "#/$defs/themeTokens"
+        }
+      },
+      "additionalProperties": false
+    },
+    "span": {
+      "type": "object",
+      "properties": {
+        "rowSpan": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "columnSpan": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "minProperties": 1,
+      "additionalProperties": false
+    },
+    "layoutBreakpoint": {
+      "type": "object",
+      "required": [
+        "minWidthPx"
+      ],
+      "properties": {
+        "minWidthPx": {
+          "type": "number",
+          "minimum": 0
+        },
+        "columns": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "const": "auto"
+            }
+          ]
+        },
+        "rows": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "const": "auto"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "tileImage": {
+      "type": "object",
+      "required": [
+        "src"
+      ],
+      "properties": {
+        "src": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alt": {
+          "type": "string"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fit": {
+          "enum": [
+            "contain",
+            "cover",
+            "fill",
+            "none"
+          ]
+        },
+        "position": {
+          "enum": [
+            "center",
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "top-left",
+            "top-right",
+            "bottom-left",
+            "bottom-right"
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "rotationDeg": {
+          "type": "number"
+        },
+        "blend": {
+          "enum": [
+            "normal",
+            "multiply",
+            "screen",
+            "overlay",
+            "soft-light"
+          ]
+        },
+        "animated": {
+          "type": "boolean"
+        },
+        "animation": {
+          "$ref": "#/$defs/animation"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tileSplit": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "enum": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        "ratio": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "divider": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tileText": {
+      "type": "object",
+      "properties": {
+        "showNumber": {
+          "type": "boolean"
+        },
+        "showSymbol": {
+          "type": "boolean"
+        },
+        "showLabel": {
+          "type": "boolean"
+        },
+        "showCategory": {
+          "type": "boolean"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "symbolSize": {
+          "enum": [
+            "sm",
+            "md",
+            "lg"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "tileGlass": {
+      "type": "object",
+      "properties": {
+        "blurPx": {
+          "type": "number",
+          "minimum": 0
+        },
+        "saturation": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tintOpacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "highlightOpacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "borderOpacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "shadowStrength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "tileTextStyle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "visible": {
+          "type": "boolean"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fontFamily": {
+          "type": "string"
+        },
+        "fontSize": {
+          "type": "string"
+        },
+        "fontWeight": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1000
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "fontStyle": {
+          "enum": [
+            "normal",
+            "italic"
+          ]
+        },
+        "letterSpacing": {
+          "type": "string"
+        },
+        "lineHeight": {
+          "oneOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "textTransform": {
+          "enum": [
+            "none",
+            "uppercase",
+            "lowercase",
+            "capitalize"
+          ]
+        },
+        "color": {
+          "type": "string"
+        },
+        "textAlign": {
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        "gradientText": {
+          "type": "object",
+          "required": [
+            "from",
+            "to"
+          ],
+          "properties": {
+            "from": {
+              "type": "string"
+            },
+            "to": {
+              "type": "string"
+            },
+            "angleDeg": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "tileTypography": {
+      "type": "object",
+      "properties": {
+        "symbol": {
+          "$ref": "#/$defs/tileTextStyle"
+        },
+        "title": {
+          "$ref": "#/$defs/tileTextStyle"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/tileTextStyle"
+        },
+        "meta": {
+          "$ref": "#/$defs/tileTextStyle"
+        }
+      },
+      "additionalProperties": false
+    },
+    "animation": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "play",
+            "pause"
+          ]
+        },
+        "speed": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 4
+        },
+        "controls": {
+          "type": "boolean"
+        },
+        "respectReducedMotion": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
