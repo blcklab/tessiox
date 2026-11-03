@@ -92,3 +92,7 @@ Open `http://localhost:4173/demo/` for the Vanilla demo. The Vue adapter and pri
 Tessiox follows semantic versioning. Features may evolve in future releases; breaking API changes will be versioned accordingly. Issues and contributions are welcome at [GitHub](https://github.com/blcklab/tessiox).
 
 MIT License. © BLCKLAB.
+
+### Tile corner labels (0.1.1)
+
+Use `visual.badge` to put small `NEW`, `BETA`, `DEMO` or `LIVE` labels on any tile, with configurable positions, colors, font size and opacity. See [the corner-label guide](docs/corner-labels.md).

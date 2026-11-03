@@ -1,7 +1,7 @@
 /** M2 Vanilla DOM adapter. No DOM code is imported by the headless root entry. */
 import type {
   BrowserOptions, GridController, GridItem, GridPosition, GridView, ImageLayer, ItemId,
-  TableOptions, ThemeSelection, ThemeTokens, TileVisual, TileOptions, TileImage, TileText, TileSplit, VisualLayer, TileTypography, TileTextStyle, AnimationOptions,
+  TableOptions, ThemeSelection, ThemeTokens, TileVisual, TileOptions, TileImage, TileText, TileSplit, VisualLayer, TileTypography, TileTextStyle, TileBadge, AnimationOptions,
 } from '../contracts.js';
 import { createGridController, type HeadlessGridController } from '../core/controller.js';
 import { GifPlayer, isGifAsset, normalizedSpeed } from './gif-player.js';
@@ -502,6 +502,36 @@ export class VanillaElementGrid<T extends GridItem = GridItem> implements Elemen
     target.append(img);
     this.registerGif(img, src, data.animation, data.animated);
   }
+  private addBadge(control: HTMLButtonElement, badge: TileBadge | undefined): void {
+    if (!badge || badge.visible === false || typeof badge.text !== 'string' || !badge.text.trim()) return;
+    const label = badge.text.trim();
+    const node = text('eg-corner-badge', label);
+    node.dataset.position = badge.position ?? 'top-right';
+    node.dataset.variant = badge.variant ?? 'soft';
+    node.title = label;
+    control.title = `${control.title} · ${label}`;
+    if (badge.opacity !== undefined && Number.isFinite(badge.opacity)) node.style.opacity = String(Math.max(0, Math.min(1, badge.opacity)));
+    const accent = safeColor(badge.color);
+    if (accent) css(node, '--eg-badge-accent', accent);
+    const textColor = safeColor(badge.textColor);
+    if (textColor) css(node, '--eg-badge-text', textColor);
+    const background = safeColor(badge.backgroundColor);
+    if (background) css(node, '--eg-badge-background', background);
+    const border = safeColor(badge.borderColor);
+    if (border) css(node, '--eg-badge-border', border);
+    const family = safeFont(badge.fontFamily);
+    if (family) node.style.fontFamily = family;
+    for (const [key, value] of [
+      ['font-size', badge.fontSize],
+      ['font-weight', badge.fontWeight === undefined ? undefined : String(badge.fontWeight)],
+      ['letter-spacing', badge.letterSpacing],
+    ] as const) {
+      const safe = safeCSS(key, value);
+      if (safe) node.style.setProperty(key, safe);
+    }
+    control.dataset.badgePosition = node.dataset.position;
+    control.append(node);
+  }
   private populateTile(control: HTMLButtonElement, item: T): void {
     this.activeTileId = item.id;
     control.replaceChildren();
@@ -509,6 +539,9 @@ export class VanillaElementGrid<T extends GridItem = GridItem> implements Elemen
     control.setAttribute('aria-label', item.label);
     control.title = item.label;
     const { visual, variant, text: textOpts, typography, split, background, foreground } = this.composition(item);
+    const badge = { ...this.opts.tile?.badge, ...visual.badge };
+    if (badge.visible !== false && typeof badge.text === 'string' && badge.text.trim())
+      control.setAttribute('aria-label', `${item.label}, ${badge.text.trim()}`);
     control.dataset.variant = variant;
     control.dataset.splitDirection = split.direction ?? 'vertical';
     control.dataset.divider = String(split.divider ?? true);
@@ -582,6 +615,7 @@ export class VanillaElementGrid<T extends GridItem = GridItem> implements Elemen
     }
     body.append(artwork, info);
     control.append(body);
+    this.addBadge(control, badge);
     if (item.categoryIds?.length) control.setAttribute('data-category', item.categoryIds[0]!);
     this.activeTileId = null;
   }
@@ -830,6 +864,7 @@ export class VanillaElementGrid<T extends GridItem = GridItem> implements Elemen
       ...this.opts.tile,
       ...patch.tile,
       typography: mergeTypography(this.opts.tile?.typography, patch.tile?.typography),
+      badge: { ...this.opts.tile?.badge, ...patch.tile?.badge },
     };
     this.opts = {
       ...this.opts, ...patch,

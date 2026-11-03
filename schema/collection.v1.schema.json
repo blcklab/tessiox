@@ -426,6 +426,9 @@
         },
         "typography": {
           "$ref": "#/$defs/tileTypography"
+        },
+        "badge": {
+          "$ref": "#/$defs/tileBadge"
         }
       },
       "additionalProperties": false
@@ -632,6 +635,9 @@
         },
         "typography": {
           "$ref": "#/$defs/tileTypography"
+        },
+        "badge": {
+          "$ref": "#/$defs/tileBadge"
         }
       },
       "additionalProperties": false
@@ -1103,6 +1109,72 @@
         }
       },
       "additionalProperties": false
+    },
+    "tileBadge": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "position": {
+          "enum": [
+            "top-right",
+            "top-left",
+            "bottom-right",
+            "bottom-left"
+          ]
+        },
+        "variant": {
+          "enum": [
+            "soft",
+            "solid",
+            "outline",
+            "plain"
+          ]
+        },
+        "color": {
+          "type": "string"
+        },
+        "backgroundColor": {
+          "type": "string"
+        },
+        "borderColor": {
+          "type": "string"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fontFamily": {
+          "type": "string"
+        },
+        "fontSize": {
+          "type": "string"
+        },
+        "fontWeight": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1000
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "letterSpacing": {
+          "type": "string"
+        },
+        "textColor": {
+          "type": "string"
+        }
+      }
     }
   }
 }

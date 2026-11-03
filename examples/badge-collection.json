@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "badges-showcase",
+  "label": "Project status labels",
+  "layout": "auto-grid",
+  "layoutOptions": { "columns": 4, "rows": 2, "columnGapPx": 8, "rowGapPx": 8 },
+  "tile": { "badge": { "position": "top-right", "variant": "soft", "fontSize": "9px" } },
+  "items": [
+    { "id": "sekai", "label": "Sekai64", "symbol": "Sk", "visual": { "accent": "#9277ec", "badge": { "text": "STABLE", "variant": "outline" } } },
+    { "id": "anyo", "label": "Anyo", "symbol": "An", "visual": { "accent": "#6875ef", "badge": { "text": "BETA" } } },
+    { "id": "luna", "label": "Luna", "symbol": "Lu", "visual": { "accent": "#9171ec", "badge": { "text": "NEW", "variant": "solid", "textColor": "#ffffff" } } },
+    { "id": "helios", "label": "Helios", "symbol": "He", "visual": { "accent": "#e9a22f", "badge": { "text": "LIVE", "variant": "plain" } } },
+    { "id": "bridge", "label": "Bridge", "symbol": "Br", "visual": { "badge": { "visible": false } } },
+    { "id": "sirius", "label": "SiriusX", "symbol": "Sx", "visual": { "badge": { "text": "PUBLIC", "position": "bottom-right" } } },
+    { "id": "grapheox", "label": "Grapheox", "symbol": "Gr", "visual": { "badge": { "text": "LAB", "position": "bottom-left" } } },
+    { "id": "kineox", "label": "Kineox", "symbol": "Ki", "visual": { "badge": { "text": "PREVIEW", "position": "top-left" } } }
+  ]
+}

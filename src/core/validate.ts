@@ -95,6 +95,19 @@ export function validateTileAppearance(value: TileVisual | TileOptions, path = '
         invariant(v <= 1, 'INVALID_TILE_GLASS', `${path}.glass.${key} must be at most 1`);
     }
   }
+  if (value.badge) {
+    const badge = value.badge;
+    invariant(badge.text === undefined || typeof badge.text === 'string', 'INVALID_TILE_BADGE', `${path}.badge.text must be a string`);
+    invariant(badge.visible === undefined || typeof badge.visible === 'boolean', 'INVALID_TILE_BADGE', `${path}.badge.visible must be boolean`);
+    if (badge.position !== undefined) invariant(
+      ['top-right', 'top-left', 'bottom-right', 'bottom-left'].includes(badge.position),
+      'INVALID_TILE_BADGE', `${path}.badge.position is not supported`);
+    if (badge.variant !== undefined) invariant(
+      ['soft', 'solid', 'outline', 'plain'].includes(badge.variant),
+      'INVALID_TILE_BADGE', `${path}.badge.variant is not supported`);
+    if (badge.opacity !== undefined) invariant(Number.isFinite(badge.opacity) && badge.opacity >= 0 && badge.opacity <= 1,
+      'INVALID_TILE_BADGE', `${path}.badge.opacity must be between 0 and 1`);
+  }
   validateImage(value.backgroundImage, 'backgroundImage');
   validateImage(value.foregroundImage, 'foregroundImage');
 }

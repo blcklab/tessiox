@@ -193,3 +193,27 @@
 .eg .eg-animation-toggle:disabled { opacity:.5;cursor:default; }
 /* Canvas-based decoded GIF frames preserve image sizing and transform controls. */
 .eg canvas.eg-composed-image, .eg canvas.eg-art-image {display:block;}
+
+
+/* v0.1.1: optional, non-interactive labels that belong to the tile data. */
+.eg .eg-corner-badge {
+  --eg-badge-accent:var(--eg-item-accent);
+  position:absolute;z-index:5;max-width:min(61%, 9em);box-sizing:border-box;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;
+  display:block;padding:3px 5px;border-radius:5px;
+  font-size:clamp(.44rem,.75vw,.62rem);font-weight:700;line-height:1.05;letter-spacing:.045em;
+  color:var(--eg-badge-text,var(--eg-badge-accent));border:1px solid var(--eg-badge-border,transparent);
+  background:var(--eg-badge-background,color-mix(in srgb,var(--eg-badge-accent) 10%,var(--eg-surface)));
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+}
+.eg .eg-corner-badge[data-position="top-right"]{top:5px;right:5px}
+.eg .eg-corner-badge[data-position="top-left"]{top:5px;left:5px}
+.eg .eg-corner-badge[data-position="bottom-right"]{bottom:5px;right:5px}
+.eg .eg-corner-badge[data-position="bottom-left"]{bottom:5px;left:5px}
+.eg .eg-corner-badge[data-variant="solid"]{color:var(--eg-badge-text,var(--eg-surface));background:var(--eg-badge-background,var(--eg-badge-accent))}
+.eg .eg-corner-badge[data-variant="outline"]{background:var(--eg-badge-background,transparent);border-color:var(--eg-badge-border,var(--eg-badge-accent))}
+.eg .eg-corner-badge[data-variant="plain"]{background:var(--eg-badge-background,transparent);border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;padding:2px}
+.eg .eg-tile[data-badge-position="top-left"] .eg-number{margin-top:16px}
+.eg .eg-tile[data-badge-position="bottom-left"] .eg-tile-info{padding-bottom:16px}
+.eg .eg-tile[data-badge-position="bottom-right"] .eg-tile-info{padding-right:18px}
+@media (forced-colors:active){.eg .eg-corner-badge{background:Canvas;color:CanvasText;border:1px solid CanvasText;backdrop-filter:none}}

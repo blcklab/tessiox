@@ -117,6 +117,25 @@ export interface TileTextStyle {
   readonly gradientText?: { readonly from: string; readonly to: string; readonly angleDeg?: number };
 }
 
+/** Optional non-interactive corner label. Independent of the `badge` tile variant.
+ * Style defaults can be supplied globally via `tile.badge` and overridden per item.
+ */
+export interface TileBadge {
+  readonly text?: string; // e.g. NEW, BETA, DEMO, LIVE
+  readonly visible?: boolean;
+  readonly position?: 'top-right' | 'top-left' | 'bottom-right' | 'bottom-left';
+  readonly variant?: 'soft' | 'solid' | 'outline' | 'plain';
+  readonly color?: string; // Accent color; defaults to the item's accent
+  readonly textColor?: string; // Optional text color override (useful for solid badges)
+  readonly backgroundColor?: string;
+  readonly borderColor?: string;
+  readonly opacity?: number; // 0..1
+  readonly fontFamily?: string;
+  readonly fontSize?: string; // validated CSS size
+  readonly fontWeight?: number | string;
+  readonly letterSpacing?: string;
+}
+
 export interface TileTypography {
   readonly symbol?: TileTextStyle;
   readonly title?: TileTextStyle;
@@ -146,6 +165,7 @@ export interface TileVisual {
   readonly variant?: TileVariant;
   readonly split?: TileSplit;
   readonly typography?: TileTypography; // independent symbol, label, metadata and subtitle controls
+  readonly badge?: TileBadge; // optional corner label; also accepts global tile defaults
   readonly backgroundImage?: TileImage; // subtle watermark, independent from symbol
   readonly foregroundImage?: TileImage; // art-first icon; falls back to symbol
   readonly text?: TileText;
@@ -348,6 +368,7 @@ export interface TileOptions {
   readonly backgroundImage?: TileImage;
   readonly foregroundImage?: TileImage;
   readonly typography?: TileTypography;
+  readonly badge?: TileBadge;
   readonly text?: TileText;
 }
 

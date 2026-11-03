@@ -1,6 +1,6 @@
 {
   "name": "@blcklab/tessiox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Data-driven visual collection and periodic-style tile engine for Vanilla JavaScript and TypeScript",
   "scripts": {

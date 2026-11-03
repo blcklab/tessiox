@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Tessiox 0.1.1 — Corner labels</title>
+<link rel="stylesheet" href="../dist/dom/style.css"/>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#171928;background:#f5f6fb}
+*{box-sizing:border-box}body{margin:0;padding:54px 26px 80px}main{max-width:1050px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.17em;font-weight:700;color:#9177e7;text-transform:uppercase}h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.06em;line-height:1.05;margin:15px 0 15px;font-weight:650}
+p{font-size:14px;line-height:1.7;color:#737a91;max-width:670px;margin:0 0 27px}
+.panel{border:1px solid #dfe3ed;border-radius:24px;padding:30px 22px 10px;background:rgba(255,255,255,.6)}
+.footer{margin-top:18px;font-size:11px;color:#7c849a}.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}button.control{border:1px solid #dce0e9;border-radius:999px;background:white;padding:8px 14px;cursor:pointer;color:#3c4058}
+#demo .eg{max-width:none;padding:0!important;background:none!important}#demo .eg-tile {box-shadow:0 4px 12px rgba(20,25,50,.035)}
+#demo .eg-corner-badge{font-size:10px}
+@media(max-width:650px){body{padding:32px 15px}.panel{padding:15px}#demo .eg-corner-badge{font-size:8px}}
+</style>
+</head><body><main>
+<div class="eyebrow">BLCKLAB · TESSIOX 0.1.1</div>
+<h1>Every tile, its own label.</h1>
+<p>A tiny corner label for a project status, music release, science collection, or anything else. All badges are controlled by data, including their position, colors, and typography.</p>
+<div class="controls"><button id="toggle-theme" class="control">Toggle dark mode</button><button id="toggle-badge" class="control">Hide/show Luna badge</button><button id="cycle-position" class="control">Move Luna badge</button></div>
+<div class="panel"><div id="demo"></div></div>
+<div class="footer">Vanilla JS · No Vue dependency · No predefined dataset · Tessiox public API</div>
+</main><script type="module" src="./corner-labels.mjs"></script></body></html>
