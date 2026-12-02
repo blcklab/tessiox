@@ -1,0 +1,265 @@
+export function run({ module }) {
+  const lifetime = new AbortController();
+  const { signal } = lifetime;
+
+  function element(name) {
+    const node = document.getElementById(`tessiox-${name}`);
+    if (!node) {
+      throw new Error(`Missing Tessiox element: tessiox-${name}`);
+    }
+    return node;
+  }
+
+  function listen(name, event, handler) {
+    element(name).addEventListener(event, handler, { signal });
+  }
+
+  const categories = [
+    { id: 'graphics', label: 'Graphics' },
+    { id: 'science', label: 'Science' },
+    { id: 'tools', label: 'Developer tools' },
+    { id: 'media', label: 'Media' },
+  ];
+
+  const items = [
+    {
+      "id": "luna",
+      "label": "Luna",
+      "symbol": "Lu",
+      "number": 1,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Orbital presentation",
+      "visual": {
+        "accent": "#b5b9f0"
+      }
+    },
+    {
+      "id": "helios",
+      "label": "Helios",
+      "symbol": "He",
+      "number": 2,
+      "categoryIds": [
+        "science"
+      ],
+      "description": "Solar calculations",
+      "visual": {
+        "accent": "#e5bd76"
+      }
+    },
+    {
+      "id": "anyo",
+      "label": "Anyo",
+      "symbol": "An",
+      "number": 3,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Declarative worlds",
+      "visual": {
+        "accent": "#8fc5bf"
+      }
+    },
+    {
+      "id": "sekai64",
+      "label": "Sekai64",
+      "symbol": "Sk",
+      "number": 4,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "GPU rendering",
+      "visual": {
+        "accent": "#9eb8da"
+      }
+    },
+    {
+      "id": "yuirinx",
+      "label": "Yuirinx",
+      "symbol": "Yu",
+      "number": 5,
+      "categoryIds": [
+        "tools"
+      ],
+      "description": "Syntax highlighting",
+      "visual": {
+        "accent": "#dfafbc"
+      }
+    },
+    {
+      "id": "porma",
+      "label": "Porma",
+      "symbol": "Po",
+      "number": 6,
+      "categoryIds": [
+        "tools"
+      ],
+      "description": "Reactive components",
+      "visual": {
+        "accent": "#a4d0a1"
+      }
+    },
+    {
+      "id": "bridge",
+      "label": "Bridge",
+      "symbol": "Br",
+      "number": 7,
+      "categoryIds": [
+        "tools"
+      ],
+      "description": "Command interfaces",
+      "visual": {
+        "accent": "#8bc5a4"
+      }
+    },
+    {
+      "id": "qrypt",
+      "label": "Qrypt",
+      "symbol": "Qy",
+      "number": 8,
+      "categoryIds": [
+        "science"
+      ],
+      "description": "QR codes",
+      "visual": {
+        "accent": "#91cbd5"
+      }
+    },
+    {
+      "id": "omnimatrix",
+      "label": "OmniMatrix",
+      "symbol": "Om",
+      "number": 9,
+      "categoryIds": [
+        "science"
+      ],
+      "description": "Optical data transfer",
+      "visual": {
+        "accent": "#c7a8d7"
+      }
+    },
+    {
+      "id": "solis",
+      "label": "Solis",
+      "symbol": "So",
+      "number": 10,
+      "categoryIds": [
+        "science"
+      ],
+      "description": "Time-aware lighting",
+      "visual": {
+        "accent": "#e6bb87"
+      }
+    },
+    {
+      "id": "tessiox",
+      "label": "Tessiox",
+      "symbol": "Te",
+      "number": 11,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Visual collections",
+      "visual": {
+        "accent": "#a4d7c7"
+      }
+    },
+    {
+      "id": "kineox",
+      "label": "Kineox",
+      "symbol": "Ki",
+      "number": 12,
+      "categoryIds": [
+        "media"
+      ],
+      "description": "Cinematic video",
+      "visual": {
+        "accent": "#c7b4dc"
+      }
+    },
+    {
+      "id": "grapheox",
+      "label": "Grapheox",
+      "symbol": "Gr",
+      "number": 13,
+      "categoryIds": [
+        "science"
+      ],
+      "description": "Data visualization",
+      "visual": {
+        "accent": "#9fc5ee"
+      }
+    },
+    {
+      "id": "naviox",
+      "label": "Naviox",
+      "symbol": "Na",
+      "number": 14,
+      "categoryIds": [
+        "tools"
+      ],
+      "description": "Command navigation",
+      "visual": {
+        "accent": "#e2b5a9"
+      }
+    },
+    {
+      "id": "pxlrei",
+      "label": "Pxlrei",
+      "symbol": "Px",
+      "number": 15,
+      "categoryIds": [
+        "graphics"
+      ],
+      "description": "Pixel rendering",
+      "visual": {
+        "accent": "#e9c278"
+      }
+    },
+    {
+      "id": "kireix",
+      "label": "Kireix",
+      "symbol": "Kr",
+      "number": 16,
+      "categoryIds": [
+        "tools"
+      ],
+      "description": "Theme systems",
+      "visual": {
+        "accent": "#b5b5df"
+      }
+    }
+  ];
+
+  const grid = module.createTessiox(element('grid'), {
+    title: 'BLCKLAB catalogue',
+    items,
+    categories,
+    theme: 'premium-glass',
+    colorMode: 'dark',
+    layoutOptions: { columns: 3, rows: 'auto' },
+    tile: { minSizePx: 66 },
+    browser: {
+      searchable: true,
+      categoryFilter: true,
+      categoryMode: 'multiple',
+      sortable: true,
+      pagination: 'pages',
+      pageSize: 6,
+      showFeaturedPreview: true,
+      allowFullscreen: false,
+    },
+    onEvent(event) {
+      if (event.type === 'select' && event.item) {
+        element('status').textContent = `Selected: ${event.item.label}`;
+      }
+    },
+  });
+  element('status').textContent = 'Try search, filters, and keyboard navigation.';
+
+  return () => {
+    lifetime.abort();
+    grid.destroy();
+  };
+}

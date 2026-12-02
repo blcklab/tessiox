@@ -1,0 +1,8 @@
+{
+  "description": "Explore the new 0.1.1 corner-label API and per-item overrides.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 740
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Edit a JSON collection and inspect the actual headless query and layout result.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 760
+  }
+}

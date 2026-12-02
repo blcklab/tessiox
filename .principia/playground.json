@@ -1,0 +1,100 @@
+{
+  "title": "Tessiox Playground",
+  "description": "Interactive visual collection and identity tile laboratory.",
+  "defaultPlugin": "studio",
+  "plugins": [
+    {
+      "id": "studio",
+      "label": "Collection Studio",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/tessiox",
+        "version": "0.1.1",
+        "path": "dist/dom/index.js"
+      },
+      "examplesRoot": ".principia/playground/studio/examples",
+      "defaultExample": "collection-studio",
+      "examples": [
+        {
+          "id": "collection-studio",
+          "label": "Collection Studio",
+          "description": "A visual collection of BLCKLAB software, built with native Tessiox tiles.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        },
+        {
+          "id": "identity-designer",
+          "label": "Identity Tile Designer",
+          "description": "Customize typography, materials, and a locally generated artwork layer.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "corner-labels",
+          "label": "Corner Label Laboratory",
+          "description": "Explore the new 0.1.1 corner-label API and per-item overrides.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 740
+          }
+        },
+        {
+          "id": "periodic-table",
+          "label": "Periodic Table",
+          "description": "Explore all 118 elements using an explicit positioned layout. Scroll horizontally on small screens.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 790
+          }
+        },
+        {
+          "id": "catalogue",
+          "label": "Collection Browser",
+          "description": "Native search, category filtering, pagination, and featured previews.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        },
+        {
+          "id": "responsive-layout",
+          "label": "Responsive Layout Lab",
+          "description": "Change container width, grid columns, and spacing without replacing the app.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 850
+          }
+        }
+      ]
+    },
+    {
+      "id": "headless",
+      "label": "Headless Core",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/tessiox",
+        "version": "0.1.1",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/headless/examples",
+      "defaultExample": "data-lab",
+      "examples": [
+        {
+          "id": "data-lab",
+          "label": "Headless Data Laboratory",
+          "description": "Edit a JSON collection and inspect the actual headless query and layout result.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 760
+          }
+        }
+      ]
+    }
+  ]
+}

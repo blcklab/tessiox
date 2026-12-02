@@ -1,0 +1,28 @@
+<main class="tx">
+  <header>
+    <div class="kicker">BLCKLAB / TESSIOX / 0.1.1</div>
+    <h1>Headless Data Laboratory</h1>
+    <p>Edit a JSON collection and inspect the actual headless query and layout result.</p>
+  </header>
+  <div class="controls">
+    <label for="tessiox-query">Search
+      <input id="tessiox-query" type="text" value="" >
+    </label>
+    <label for="tessiox-width">Measured width
+      <input id="tessiox-width" type="range" value="640" min="240" max="1200" step="40">
+    </label>
+    <button id="tessiox-apply" type="button">Apply JSON</button>
+  </div>
+  <div class="split">
+    <section class="panel">
+      <h2>Editable items</h2>
+      <textarea id="tessiox-source" rows="16" aria-label="Collection JSON"></textarea>
+    </section>
+    <section class="panel">
+      <h2>Actual headless view</h2>
+      <pre id="tessiox-output"></pre>
+    </section>
+  </div>
+  <p id="tessiox-status" class="status" aria-live="polite"></p>
+  <footer>Native Tessiox API · Local data · No external assets</footer>
+</main>

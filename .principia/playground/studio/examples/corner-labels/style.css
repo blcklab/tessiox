@@ -1,0 +1,385 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #10191b;
+  color: #e5eeeb;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+.tx {
+  max-width: 1200px;
+  padding: clamp(14px, 3vw, 32px);
+  margin: auto;
+}
+.kicker {
+  color: #9acabb;
+  font: 11px/1.5 monospace;
+  letter-spacing: .14em;
+}
+h1 {
+  margin: 6px 0;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 550;
+  letter-spacing: -.045em;
+}
+h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 550;
+}
+p {
+  color: #a6b8b6;
+  margin: 6px 0 14px;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+  margin: 20px 0;
+}
+.controls label {
+  display: grid;
+  gap: 5px;
+  flex: 1 1 130px;
+  font-size: 12px;
+  color: #b6c7c4;
+}
+.controls input, .controls select, .controls button {
+  color: #e3eeea;
+  background: #1e2d30;
+  border: 1px solid #405451;
+  border-radius: 7px;
+  padding: 8px;
+  min-height: 37px;
+  font: inherit;
+  max-width: 100%;
+}
+.controls input[type="range"] {
+  accent-color: #9acabb;
+}
+.controls input[type="color"] {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #9acabb;
+  outline-offset: 2px;
+}
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.panel {
+  border: 1px solid #354a47;
+  background: #182427;
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 0;
+}
+.feature {
+  background: radial-gradient(ellipse at 80% 10%, #345449, #182427 65%);
+  min-height: 240px;
+}
+.feature-symbol {
+  color: #aed8c8;
+  font-size: 84px;
+  line-height: 1.3;
+  letter-spacing: -.08em;
+}
+.status {
+  min-height: 24px;
+  color: #9acabb;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+pre, textarea {
+  width: 100%;
+  padding: 12px;
+  background: #10191b;
+  color: #d0e5dd;
+  border: 1px solid #354a47;
+  border-radius: 8px;
+  font: 12px/1.5 monospace;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+pre {
+  max-height: 320px;
+}
+.stage {
+  max-width: 240px;
+  margin: 12px auto;
+}
+footer {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #354a47;
+  color: #9aaead;
+  font-size: 12px;
+}
+/* Local host styles for the native Tessiox DOM elements. */
+.eg {
+  color: var(--eg-text);
+  background: var(--eg-background);
+  border: 1px solid var(--eg-border);
+  border-radius: 12px;
+  padding: 12px;
+  font-family: var(--eg-font, system-ui);
+  min-width: 0;
+}
+.eg [hidden] {
+  display: none !important;
+}
+.eg .eg-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.eg .eg-header, .eg .eg-categories, .eg .eg-tags-filter, .eg .eg-pager, .eg .eg-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.eg .eg-header {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.eg .eg-toolbar {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.eg .eg-search, .eg select, .eg button:not(.eg-tile) {
+  color: var(--eg-text);
+  background: var(--eg-surface);
+  border: 1px solid var(--eg-border);
+  border-radius: 6px;
+  padding: 7px;
+  font: inherit;
+}
+.eg .eg-chip[aria-pressed="true"] {
+  border-color: var(--eg-accent);
+}
+.eg .eg-scroll {
+  overflow: auto;
+  max-width: 100%;
+  padding: 2px 2px 6px;
+}
+.eg .eg-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--eg-columns, 4), minmax(var(--eg-tile-min, 68px), var(--eg-tile-max, 1fr)));
+  gap: var(--eg-row-gap, 8px) var(--eg-column-gap, 8px);
+}
+.eg .eg-cell {
+  aspect-ratio: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  position: relative;
+}
+.eg .eg-tile {
+  --eg-item-accent: var(--eg-accent);
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: clamp(4px, 1vw, 11px);
+  color: var(--eg-text);
+  background: var(--eg-item-background, var(--eg-surface));
+  border: 1px solid var(--eg-border);
+  border-radius: var(--eg-radius, 8px);
+  overflow: hidden;
+  font: inherit;
+}
+.eg .eg-tile:hover, .eg .eg-selected {
+  border-color: var(--eg-item-accent);
+}
+.eg .eg-selected {
+  box-shadow: inset 0 0 0 1px var(--eg-item-accent);
+}
+.eg .eg-number {
+  color: var(--eg-muted);
+  font: 10px/1 monospace;
+  z-index: 1;
+}
+.eg .eg-tile-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  z-index: 1;
+}
+.eg .eg-artwork {
+  display: grid;
+  place-items: center;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.eg .eg-symbol {
+  color: var(--eg-item-accent, var(--eg-accent));
+  font-size: clamp(19px, 3.8vw, 36px);
+  font-weight: 650;
+  letter-spacing: -.055em;
+  line-height: 1;
+}
+.eg .eg-label, .eg .eg-subtitle, .eg .eg-category {
+  display: block;
+  font-size: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.eg .eg-background-art, .eg .eg-layer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.eg .eg-art-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.eg .eg-tile[data-variant="split"] .eg-tile-body {
+  display: grid;
+  align-items: center;
+}
+.eg .eg-tile[data-material="glass"], .eg[data-glass="true"] .eg-tile:not([data-material="flat"]) {
+  background: color-mix(in srgb, var(--eg-surface) 78%, transparent);
+  backdrop-filter: blur(var(--eg-blur, 8px));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .13);
+}
+.eg .eg-tile[data-material="outlined"] {
+  background: transparent;
+  border-color: var(--eg-item-accent);
+}
+.eg .eg-tile[data-material="soft"] {
+  background: color-mix(in srgb, var(--eg-item-accent) 15%, var(--eg-surface));
+}
+.eg .eg-tile[data-material="elevated"] {
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .22);
+}
+.eg .eg-tile[data-material="frosted"] {
+  background: color-mix(in srgb, var(--eg-surface) 65%, transparent);
+  backdrop-filter: blur(14px);
+}
+.eg .eg-corner-badge {
+  position: absolute;
+  z-index: 3;
+  max-width: 70%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 650;
+  color: var(--eg-badge-text, var(--eg-badge-accent, var(--eg-item-accent)));
+  background: var(--eg-badge-background, color-mix(in srgb, var(--eg-item-accent) 13%, var(--eg-surface)));
+  border: 1px solid var(--eg-badge-border, transparent);
+}
+.eg .eg-corner-badge[data-position="top-right"] {
+  top: 5px;
+  right: 5px;
+}
+.eg .eg-corner-badge[data-position="top-left"] {
+  top: 5px;
+  left: 5px;
+}
+.eg .eg-corner-badge[data-position="bottom-right"] {
+  bottom: 5px;
+  right: 5px;
+}
+.eg .eg-corner-badge[data-position="bottom-left"] {
+  bottom: 5px;
+  left: 5px;
+}
+.eg .eg-corner-badge[data-variant="outline"] {
+  background: transparent;
+  border-color: var(--eg-badge-accent, var(--eg-item-accent));
+}
+.eg .eg-corner-badge[data-variant="solid"] {
+  background: var(--eg-badge-accent, var(--eg-item-accent));
+  color: #142020;
+}
+.eg .eg-corner-badge[data-variant="plain"] {
+  background: transparent;
+}
+.eg .eg-tile[data-badge-position="top-left"] .eg-number {
+  margin-top: 17px;
+}
+.eg .eg-tile[data-badge-position^="bottom"] .eg-tile-info {
+  padding-bottom: 17px;
+}
+.eg .eg-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-top: 12px;
+  border: 1px solid var(--eg-border);
+  border-radius: 8px;
+  background: var(--eg-surface);
+}
+.eg .eg-featured-symbol {
+  min-width: 76px;
+  min-height: 85px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.eg .eg-description, .eg .eg-summary, .eg .eg-muted, .eg .eg-page-number {
+  color: var(--eg-muted);
+  font-size: 12px;
+}
+.eg .eg-pager {
+  justify-content: center;
+  margin: 12px 0;
+}
+.eg .eg-empty {
+  grid-column: 1 / -1;
+  padding: 20px;
+  text-align: center;
+}
+.eg .eg-error {
+  color: #e68a80;
+}
+.periodic .eg {
+  padding: 8px;
+}
+.periodic .eg-tile {
+  border-radius: 4px;
+  padding: 3px;
+}
+.periodic .eg-symbol {
+  font-size: 18px;
+}
+.periodic .eg-number, .periodic .eg-label {
+  font-size: 8px;
+}
+@media (max-width: 680px) {
+  .split {
+  grid-template-columns: minmax(0, 1fr);
+}
+  .panel {
+  padding: 12px;
+}
+}

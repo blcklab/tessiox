@@ -1,0 +1,56 @@
+<main class="tx">
+  <header>
+    <div class="kicker">BLCKLAB / TESSIOX / 0.1.1</div>
+    <h1>Identity Tile Designer</h1>
+    <p>Customize typography, materials, and a locally generated artwork layer.</p>
+  </header>
+  <div class="controls">
+    <label for="tessiox-label">Label
+      <input id="tessiox-label" type="text" value="Aether" >
+    </label>
+    <label for="tessiox-symbol">Symbol
+      <input id="tessiox-symbol" type="text" value="Ae" >
+    </label>
+    <label for="tessiox-accent">Accent
+      <input id="tessiox-accent" type="color" value="#9acbbd" >
+    </label>
+    <label for="tessiox-material">Material
+      <select id="tessiox-material">
+        <option value="glass">Glass</option>
+        <option value="flat">Flat</option>
+        <option value="soft">Soft</option>
+        <option value="frosted">Frosted</option>
+        <option value="outlined">Outlined</option>
+        <option value="elevated">Elevated</option>
+      </select>
+    </label>
+    <label for="tessiox-variant">Composition
+      <select id="tessiox-variant">
+        <option value="classic">Classic</option>
+        <option value="split">Split</option>
+        <option value="stacked">Stacked</option>
+        <option value="symbol-only">Symbol Only</option>
+        <option value="hero">Hero</option>
+        <option value="illustrated">Illustrated</option>
+      </select>
+    </label>
+    <label for="tessiox-opacity">Artwork opacity
+      <input id="tessiox-opacity" type="range" value="0.22" min="0" max="1" step="0.05">
+    </label>
+    <label for="tessiox-size">Symbol size
+      <input id="tessiox-size" type="range" value="42" min="16" max="68" step="2">
+    </label>
+  </div>
+  <div class="split">
+    <section class="panel feature">
+      <h2>Live identity</h2>
+      <div class="stage" id="tessiox-grid"></div>
+    </section>
+    <section class="panel">
+      <h2>Item configuration</h2>
+      <pre id="tessiox-json"></pre>
+    </section>
+  </div>
+  <p id="tessiox-status" class="status" aria-live="polite"></p>
+  <footer>Native Tessiox API · Local data · No external assets</footer>
+</main>

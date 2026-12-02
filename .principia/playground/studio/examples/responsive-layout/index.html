@@ -1,0 +1,27 @@
+<main class="tx">
+  <header>
+    <div class="kicker">BLCKLAB / TESSIOX / 0.1.1</div>
+    <h1>Responsive Layout Lab</h1>
+    <p>Change container width, grid columns, and spacing without replacing the app.</p>
+  </header>
+  <div class="controls">
+    <label for="tessiox-width">Container width (%)
+      <input id="tessiox-width" type="range" value="100" min="35" max="100" step="5">
+    </label>
+    <label for="tessiox-columns">Columns
+      <select id="tessiox-columns">
+        <option value="auto">Auto</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="6">6</option>
+      </select>
+    </label>
+    <label for="tessiox-gap">Gap (px)
+      <input id="tessiox-gap" type="range" value="8" min="0" max="24" step="2">
+    </label>
+  </div>
+  <div id="tessiox-grid" class=""></div>
+  <p id="tessiox-status" class="status" aria-live="polite"></p>
+  <footer>Native Tessiox API · Local data · No external assets</footer>
+</main>

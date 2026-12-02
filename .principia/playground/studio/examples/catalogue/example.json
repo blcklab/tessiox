@@ -1,0 +1,8 @@
+{
+  "description": "Native search, category filtering, pagination, and featured previews.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  }
+}

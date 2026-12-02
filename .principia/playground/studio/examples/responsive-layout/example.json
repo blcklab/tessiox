@@ -1,0 +1,8 @@
+{
+  "description": "Change container width, grid columns, and spacing without replacing the app.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  }
+}

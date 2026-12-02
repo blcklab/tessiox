@@ -1,0 +1,8 @@
+{
+  "description": "A visual collection of BLCKLAB software, built with native Tessiox tiles.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 850
+  }
+}

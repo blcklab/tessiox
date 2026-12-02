@@ -1,0 +1,16 @@
+{
+  "title": "Tessiox",
+  "description": "Data-driven visual collections and periodic-style tiles.",
+  "project": {
+    "label": "blcklab/tessiox",
+    "url": "https://github.com/blcklab/tessiox"
+  },
+  "ref": "master",
+  "content": {
+    "root": "."
+  },
+  "entry": "README.md",
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

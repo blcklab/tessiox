@@ -1,0 +1,42 @@
+<main class="tx">
+  <header>
+    <div class="kicker">BLCKLAB / TESSIOX / 0.1.1</div>
+    <h1>Corner Label Laboratory</h1>
+    <p>Explore the new 0.1.1 corner-label API and per-item overrides.</p>
+  </header>
+  <div class="controls">
+    <label for="tessiox-text">Label text
+      <input id="tessiox-text" type="text" value="LIVE" >
+    </label>
+    <label for="tessiox-position">Position
+      <select id="tessiox-position">
+        <option value="top-right">Top Right</option>
+        <option value="top-left">Top Left</option>
+        <option value="bottom-right">Bottom Right</option>
+        <option value="bottom-left">Bottom Left</option>
+      </select>
+    </label>
+    <label for="tessiox-variant">Label style
+      <select id="tessiox-variant">
+        <option value="soft">Soft</option>
+        <option value="solid">Solid</option>
+        <option value="outline">Outline</option>
+        <option value="plain">Plain</option>
+      </select>
+    </label>
+    <label for="tessiox-accent">Label color
+      <input id="tessiox-accent" type="color" value="#8fceb5" >
+    </label>
+    <label for="tessiox-opacity">Opacity
+      <input id="tessiox-opacity" type="range" value="0.9" min="0" max="1" step="0.05">
+    </label>
+    <label for="tessiox-font">Font size
+      <input id="tessiox-font" type="range" value="11" min="8" max="18" step="1">
+    </label>
+    <label>Visible<input id="tessiox-visible" type="checkbox" checked></label>
+  </div>
+  <div id="tessiox-grid" class=""></div>
+  <pre id="tessiox-json"></pre>
+  <p id="tessiox-status" class="status" aria-live="polite"></p>
+  <footer>Native Tessiox API · Local data · No external assets</footer>
+</main>
