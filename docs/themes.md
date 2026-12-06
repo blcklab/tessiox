@@ -1,38 +1,32 @@
-# Themes, colors and glass
+# Themes
 
-Tessiox includes four theme names: `classic-minimal`, `premium-glass`, `dark-premium` and `soft-aesthetic`. Each collection may select one, and each item can override its material, accent or images.
+Choose from `classic-minimal`, `premium-glass`, `dark-premium`, or `soft-aesthetic`. Set `colorMode` to `'light'` or `'dark'`, or use `'auto'` to follow the system.
 
-```ts
+```js
 const grid = createTessioxTiles('#tiles', {
   items,
   theme: 'premium-glass',
   colorMode: 'auto',
-  tile: { material: 'glass' },
 });
 
 grid.setColorMode('dark');
-grid.setTheme('classic-minimal');
 ```
 
-`colorMode` supports `light`, `dark` and `auto` (follow system appearance). For a custom theme, define an `id`, `light` tokens and optional `dark` tokens. Supported tokens include font family, text and surface colors, accent, border, corner radius, spacing, tile size, motion timing and glass controls.
+For a custom theme, pass an object with an `id`, `light` tokens, and optional `dark` tokens. Tokens cover colors, typography, spacing, tile size, motion, and glass effects.
 
-## Glass effect controls
+## Glass effects
 
-```ts
-const item = {
-  id: 'luna', label: 'Luna',
-  visual: {
-    material: 'glass',
-    glass: {
-      blurPx: 12,
-      saturation: 1.1,
-      tintOpacity: 0.18,
-      highlightOpacity: 0.25,
-      borderOpacity: 0.35,
-      shadowStrength: 0.3,
-    },
+Set `material: 'glass'` on the shared `tile` settings or on an item's `visual` settings. Add `glass` settings there to adjust the effect.
+
+```js
+const tile = {
+  material: 'glass',
+  glass: {
+    blurPx: 12,
+    tintOpacity: 0.18,
+    borderOpacity: 0.35,
   },
 };
 ```
 
-Glass is optional and supports graceful fallback when backdrop blur is unavailable. The stylesheet is opt-in; import `@blcklab/tessiox/style.css` when using the DOM renderer.
+The built-in stylesheet includes a fallback for browsers without backdrop blur.

@@ -1,62 +1,37 @@
-# Tiles, artwork and typography
+# Tiles and styling
 
-You can style a whole collection with `tile` options and give special items their own `visual` overrides. Tessiox merges typography options **per role and per property**: changing the Luna symbol opacity does not reset its font size.
+Use `tile` to style the whole grid and `visual` to customize a single item. Typography settings merge by role and property, so changing one item's symbol color keeps the shared font size.
 
-## A subtle image behind the acronym
+## Add artwork and style the text
 
-```ts
+```js
 const luna = {
-  id: 'luna', label: 'Luna', symbol: 'Lu',
+  id: 'luna',
+  label: 'Luna',
+  symbol: 'Lu',
   visual: {
     variant: 'illustrated',
-    material: 'glass',
     accent: '#9474ed',
-    backgroundImage: {
-      src: '/assets/luna.png',
-      opacity: 0.12,
-      scale: 1.1,
-      fit: 'contain',
-      position: 'center',
-    },
+    backgroundImage: { src: '/assets/luna.png', opacity: 0.12, fit: 'contain' },
     typography: {
-      symbol: { fontSize: '32px', fontWeight: 800, opacity: 1 },
-      title: { fontSize: '11px', fontWeight: 600 },
-      meta: { opacity: 0.45 },
+      symbol: { fontSize: '32px', fontWeight: 800 },
+      title: { fontSize: '11px' },
     },
   },
 };
 ```
 
-The image and text are separate layers, so `opacity: 0.12` fades the art without fading `Lu`. Use `foregroundImage` for image-first identities. `layers` also supports decorative image, shape, icon or symbol content. An icon provider is supplied by the application through `renderIcon`.
+Image opacity affects the artwork alone. Use `foregroundImage` for artwork in front of the tile. For more control, `layers` accepts image, shape, icon, and symbol layers. Supply `renderIcon` to draw icons from your app.
 
-## Tile compositions
+Set typography for `symbol`, `title`, `subtitle`, or `meta`. Each role supports settings such as `fontFamily`, `fontSize`, `fontWeight`, `color`, and `opacity`. Load any custom fonts in your app's CSS.
 
-Built-in variants: `classic`, `split`, `stacked`, `symbol-only`, `hero`, `badge` and `illustrated`. Materials: `inherit`, `flat`, `soft`, `glass`, `frosted`, `outlined`, `elevated`.
+## Change the tile shape and finish
 
-For split tiles use `visual.split`:
+| Option | Values |
+| --- | --- |
+| `variant` | `classic`, `split`, `stacked`, `symbol-only`, `hero`, `badge`, `illustrated` |
+| `material` | `inherit`, `flat`, `soft`, `glass`, `frosted`, `outlined`, `elevated` |
 
-```ts
-visual: {
-  variant: 'split',
-  split: { direction: 'vertical', ratio: [1, 1.3], divider: true },
-}
-```
+For a split tile, set `variant: 'split'` and configure `split`. A vertical split puts the regions side by side. A horizontal split stacks them. Use `ratio` to size the regions and `divider` to draw a line between them.
 
-`vertical` separates left and right regions; `horizontal` separates top and bottom regions. The ratio controls their relative sizes.
-
-## Custom fonts and sizes
-
-Control `fontFamily`, `fontSize`, `fontWeight`, `fontStyle`, `letterSpacing`, `lineHeight`, `textTransform`, `color`, `opacity`, `textAlign` and optional `gradientText`. They can be set independently for `symbol`, `title`, `subtitle` and `meta`:
-
-```ts
-tile: {
-  typography: {
-    symbol: { fontFamily: 'Inter, sans-serif', fontSize: '30px' },
-    title: { fontSize: '12px', opacity: 0.95 },
-  },
-}
-```
-
-Supply custom fonts in your own CSS. The browser renderer validates CSS values before applying them; unsupported declarations are ignored. Very small tiles still need sensible font sizes and contrast.
-
-Animated GIFs work in background, foreground and legacy image layers. See [Animated artwork](animated-artwork.md) for optional playback controls and reduced-motion behavior.
+See also [themes](themes.md), [corner labels](corner-labels.md), and [animated artwork](animated-artwork.md).

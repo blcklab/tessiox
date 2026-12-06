@@ -1,14 +1,13 @@
-# Tessiox documentation
+# Tessiox docs
 
-Tessiox turns your data into configurable visual tiles. Start with [Getting started](getting-started.md), then use these guides when you need more control.
+[Getting started](getting-started.md) shows how to render your first grid.
 
-- [Getting started](getting-started.md)
-- [Collections and data](collections.md)
-- [Tiles, images and typography](tiles-and-styling.md)
-- [Rows, columns and layouts](layouts.md)
-- [Browser controls and interactions](browser.md)
-- [Themes and glass effects](themes.md)
-- [Optional chemistry collection](chemistry.md)
-- [Public API at a glance](api.md)
-
-These guides describe the public Vanilla/TypeScript library; you do not need a framework adapter to follow them.
+- [Collections and data](collections.md) for item fields, JSON files, and remote sources.
+- [Layouts](layouts.md) for responsive grids, pagination, and explicit positions.
+- [Tiles and styling](tiles-and-styling.md) for images, typography, and tile variants.
+- [Themes](themes.md) for light and dark appearance and glass effects.
+- [Corner labels](corner-labels.md) for small labels such as **NEW** or **BETA**.
+- [Animated artwork](animated-artwork.md) for GIF playback and reduced motion.
+- [Collection browser](browser.md) for search, filters, and previews.
+- [Chemistry preset](chemistry.md) for the 118-element periodic table.
+- [API reference](api.md) for imports and controller methods.

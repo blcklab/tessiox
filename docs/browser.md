@@ -1,21 +1,21 @@
-# Browsing and interaction
+# Collection browser
 
-Use `createTessiox` for a complete catalogue UI, or `createTessioxTiles` when your own app owns the controls and featured preview.
+Use `createTessiox` to add search, filters, pagination, and a featured preview to a grid.
 
-```ts
-const browser = createTessiox('#catalog', {
-  items,
+```js
+const browser = createTessiox('#catalogue', {
+  items: [
+    { id: 'luna', label: 'Luna', categoryIds: ['graphics'], tags: ['moon'] },
+  ],
   categories: [{ id: 'graphics', label: 'Graphics' }],
   browser: {
     searchable: true,
     categoryFilter: true,
-    categoryMode: 'multiple',
     tagFilter: true,
     sortable: true,
     pagination: 'pages',
     pageSize: 12,
     showFeaturedPreview: true,
-    showMediaGallery: true,
   },
   onEvent(event) {
     if (event.type === 'select') console.log(event.id);
@@ -23,16 +23,14 @@ const browser = createTessiox('#catalog', {
 });
 ```
 
-## Selecting and filtering
+## Control selection and search
 
-`browser.controller.setSelectedId('my-item')` selects by stable ID. Use `browser.controller.setQuery({text: 'moon'})` to filter programmatically, or `{categoryIds: ['graphics'], categoryMatch: 'any'}` to filter by category. Tag filtering accepts `tagIds`, and the controller also supports sorting through query state.
+Use `browser.controller.setSelectedId('luna')` to select a tile, or `browser.controller.setQuery({ text: 'luna' })` to search. The query also accepts `categoryIds`, `categoryMatch`, `tagIds`, `orderBy`, and `direction`. Hover and keyboard focus can update the preview while preserving the current selection.
 
-`previewId` is transient (hover/focus) and distinct from committed `selectedId`. The library emits `select`, `preview`, `query`, `data`, `status`, `config`, `catalog`, and `error` events. Subscribe with `controller.subscribe(listener)` and call the returned unsubscribe function when finished.
+`controller.subscribe(listener)` listens for state changes and returns a function you can call to unsubscribe. The grid supports arrow keys, Home, End, Page Up, and Page Down.
 
-The browser provides arrow/Home/End/Page Up/Page Down navigation. Test keyboard focus and touch interaction when integrating your own surrounding controls.
+Use `pagination: 'pages'` for large collections. The `virtual` option is reserved for future support.
 
-## Your own preview
+## Customize the preview
 
-Pass `renderPreview(item)` to return a DOM `Node` for the featured area; pass `renderTile(item)` for a custom tile body. These callbacks belong to the Vanilla renderer, not portable JSON. Or use tiles-only mode and build every part of your preview yourself. No Vue adapter is needed.
-
-**Performance:** `pagination: 'virtual'` is reserved in the public type, but full DOM virtualization is not yet implemented. Use paginated collections for very large catalogues.
+Pass `renderPreview(item)` to return a DOM node for the featured area. Use `showMediaGallery: true` to display the item's media. If your app already has its own controls and preview, mount the grid with `createTessioxTiles`.

@@ -1,11 +1,9 @@
-# Chemistry data provenance and limitations
+# Chemistry data sources
 
-The optional `presets/chemistry/collection.json` is constructed from `elements-source.json` using `scripts/build-chemistry.mjs`.
+The [chemistry preset](../../presets/chemistry/collection.json) is generated from [the local element data](elements-source.json) by [the build script](../../scripts/build-chemistry.mjs).
 
-- **Atomic number, English name, symbol:** initial local data extracted from RDKit's `Chem.GetPeriodicTable()` (RDKit is an authoring convenience, **not a runtime requirement**). Naming reference: [IUPAC's Periodic Table](https://iupac.org/what-we-do/periodic-table-of-elements/), including the officially approved 2016 names of elements 113, 115, 117 and 118.
-- **Linked per-element reference:** [PubChem elements](https://pubchem.ncbi.nlm.nih.gov/docs/elements). Each element has an HTTPS link to its PubChem profile by atomic number.
-- **Display positions and category labels:** assigned by BLCKLAB's *conventional layout mapping* (`scripts/build-chemistry.mjs`); **not** copied from an official IUPAC classification. Group-3 and period/series positioning choices are explicitly described in the collection metadata and `docs/M3-HANDOFF.md`.
+- RDKit's `Chem.GetPeriodicTable()` provided the original atomic numbers, English names, and symbols. [IUPAC's periodic table](https://iupac.org/what-we-do/periodic-table-of-elements/) is the naming reference.
+- Each item links to its [PubChem element profile](https://pubchem.ncbi.nlm.nih.gov/docs/elements).
+- BLCKLAB assigned the display positions and broad category colors. The layout places La and Ac in group 3 and Ce–Lu and Th–Lr in separate rows.
 
-Names and symbols are versioned locally. This distribution does not claim a live verified official periodic-table sync. Atomic weight and other physical/experimental values are intentionally omitted to avoid unverified or outdated scientific claims.
-
-Element information and metadata are ordinary portable JSON and are decoupled from the library's framework-independent core. The dataset file can be replaced by the consuming application's own verified collection without modifying the renderer.
+The dataset is versioned with the package. Atomic weights and other physical measurements are outside its scope.

@@ -1,42 +1,37 @@
 # Collections and data
 
-An item only needs an `id` and `label`. The ID must be unique and stable so selection survives sorting and data updates. `symbol`, `description`, `categoryIds`, `tags`, images and metadata are all optional.
+Each item needs a `label` and a unique `id`. Keep the same ID when you update an item so Tessiox can preserve its selection. Fields such as `symbol`, `description`, `categoryIds`, `tags`, and `metadata` are optional. An empty collection shows an empty state.
 
-```ts
-const items = [
-  {
-    id: 'album-001', label: 'Midnight Sky', categoryIds: ['ambient'],
-    tags: ['instrumental'], description: 'A quiet late-night record.',
-    metadata: { year: 2026 },
-  },
-];
-```
+## Load a JSON collection
 
-## Portable JSON collection
-
-Store a whole collection in a JSON file using the versioned document format:
+Save a version 1 collection as a JSON file, such as `albums.json`.
 
 ```json
 {
   "schemaVersion": 1,
   "id": "albums",
   "label": "Favorite albums",
-  "layout": "auto-grid",
-  "layoutOptions": { "columns": 4, "rows": "auto" },
   "categories": [{ "id": "ambient", "label": "Ambient" }],
-  "items": [{ "id": "album-001", "label": "Midnight Sky", "categoryIds": ["ambient"] }]
+  "items": [
+    { "id": "midnight-sky", "label": "Midnight Sky", "categoryIds": ["ambient"] }
+  ]
 }
 ```
 
-```ts
-const collection = await fetch('/albums.json').then(response => response.json());
-const grid = createTessiox('#app', collection); // import createTessiox from @blcklab/tessiox/dom
+Serve the file from your app and pass the parsed collection to Tessiox.
+
+```js
+import { createTessiox } from '@blcklab/tessiox/dom';
+
+const response = await fetch('/albums.json');
+if (!response.ok) throw new Error('Could not load albums');
+
+const collection = await response.json();
+createTessiox('#albums', collection);
 ```
 
-No items means an empty state. `items: []` also means an intentional empty state. Nothing is silently replaced with chemistry or sample software.
+The [collection schema](../schema/collection.v1.schema.json) is also available at `@blcklab/tessiox/schema/collection.v1.json`.
 
-## Runtime data
+## Load results from a server
 
-Update local data with `grid.setItems(nextItems)`. For server-backed collections, pass a `source` with `id` and `load(query, signal)`; it returns `{items, total?, hasMore?}`. Avoid providing both `items` and `source`. Tessiox passes an abort signal to the source and ignores obsolete requests. For programmatic state, use `grid.controller.setQuery(...)`, `setSelectedId(...)` or `refresh()`.
-
-For portable collection documents use the packaged [JSON Schema](../schema/collection.v1.schema.json) in the source repository, or import `@blcklab/tessiox/schema/collection.v1.json` from npm.
+For server-side searching, filtering, or paging, pass a `source` with an `id` and an async `load(query, signal)` function. The function returns `{ items, total?, hasMore? }`. Pass the signal to your request so Tessiox can cancel it when the query changes. Use either `items` or `source` for a collection.

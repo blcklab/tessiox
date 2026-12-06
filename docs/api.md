@@ -1,34 +1,38 @@
-# Public API at a glance
+# API reference
 
-## Import paths
+## Package imports
 
-| Path | Use |
+| Import | Use |
 | --- | --- |
-| `@blcklab/tessiox` | Headless controller, types, validators, layout helpers, theme helpers |
-| `@blcklab/tessiox/dom` | Vanilla DOM component factories and their TypeScript types |
-| `@blcklab/tessiox/style.css` | Optional Vanilla stylesheet |
-| `@blcklab/tessiox/presets/chemistry` | Optional chemistry JSON |
-| `@blcklab/tessiox/schema/collection.v1.json` | Collection JSON Schema |
+| `@blcklab/tessiox` | Headless controller, TypeScript types, validation, layout, and theme helpers |
+| `@blcklab/tessiox/dom` | Browser components |
+| `@blcklab/tessiox/style.css` | Styles for the browser components |
+| `@blcklab/tessiox/presets/chemistry` | Optional periodic table JSON |
+| `@blcklab/tessiox/schema/collection.v1.json` | JSON Schema for collection files |
 
-## Vanilla factories
+## Browser components
 
-- `createTessiox(target, options)` / `createElementGrid(target, options)` — full catalogue browser.
-- `createTessioxTiles(target, options)` / `createElementTiles(target, options)` — tiles without extra UI.
-- `createTessioxTile(target, item, options)` / `createElementTile(target, item, options)` — one identity tile.
+| Factory | Renders |
+| --- | --- |
+| `createTessiox(target, options)` | Collection browser |
+| `createTessioxTiles(target, options)` | Grid of tiles |
+| `createTessioxTile(target, item, options)` | Single tile |
 
-All return an `ElementGridDOM` exposing `element`, `controller`, `setItems`, `setTheme`, `setColorMode`, `updateOptions`, `refresh`, and `destroy`.
+The factories are also available as `createElementGrid`, `createElementTiles`, and `createElementTile`. Each returns a handle with `element`, `controller`, `setItems`, `setTheme`, `setColorMode`, `setAnimationPlayback`, `setAnimationSpeed`, `updateOptions`, `refresh`, and `destroy`.
 
 ## Headless controller
 
-```ts
+Import `createGridController` when you want Tessiox to handle data, state, and layout for your own renderer.
+
+```js
 import { createGridController } from '@blcklab/tessiox';
-const core = createGridController({ items: [{ id: 'a', label: 'Album A' }] });
-const state = core.getState();
-const page = core.getView({ width: 600 });
+
+const core = createGridController({
+  items: [{ id: 'album-a', label: 'Album A' }],
+});
+
 core.setQuery({ text: 'album' });
-core.destroy();
+const view = core.getView({ width: 600 });
 ```
 
-The controller additionally supports `getItems`, `getCategories`, `getResolvedSymbol`, `resolveTheme`, `setSource`, `setSelectedId`, `setPreviewId`, `setCategory`, `setCatalogOpen`, `updateOptions`, `setTheme`, `setLayout`, `refresh`, `subscribe`, and registration hooks for layouts, symbol strategies and themes.
-
-The core accepts data and measured viewport widths, and contains no browser-specific globals. DOM callbacks are intentionally not serializable to JSON. For precise fields see the exported TypeScript declarations.
+Use `getState()` to read the current query and selection, `setSource()` to swap a data source, and `subscribe()` to listen for changes. Call `destroy()` when you're done. The [exported types](../src/contracts.ts) list all options and controller methods.

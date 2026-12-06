@@ -1,49 +1,29 @@
 # Getting started
 
-Tessiox needs a mounting element and some data. It does not choose a default dataset for you.
+Follow the [README quick start](../README.md#quick-start) to install Tessiox and render a grid with `createTessioxTiles`. Import `@blcklab/tessiox/style.css` once in your app to use the built-in styles.
 
-## Install and render
+## Pick what to render
 
-```bash
-npm install @blcklab/tessiox
-```
+`createTessioxTile` renders one tile. `createTessiox` adds a collection browser with optional search, filters, and previews. Give each call its own mount element in your HTML.
 
-```html
-<div id="tiles"></div>
-```
-
-```ts
-import { createTessioxTiles } from '@blcklab/tessiox/dom';
-import '@blcklab/tessiox/style.css';
-
-const tiles = createTessioxTiles('#tiles', {
-  items: [
-    { id: 'luna', label: 'Luna', symbol: 'Lu' },
-    { id: 'sekai', label: 'Sekai64', symbol: 'Sk' },
-  ],
-  layoutOptions: { columns: 2 },
-});
-```
-
-`createTessioxTiles` renders **only** the tiles. Your app controls anything around them, including navigation and a custom featured panel.
-
-## One tile, or the complete browser
-
-```ts
+```js
 import { createTessioxTile, createTessiox } from '@blcklab/tessiox/dom';
 
-const one = createTessioxTile('#identity', { id: 'luna', label: 'Luna' });
+createTessioxTile('#identity', { id: 'luna', label: 'Luna', symbol: 'Lu' });
+
 const browser = createTessiox('#catalogue', {
   title: 'My projects',
   items: [{ id: 'anyo', label: 'Anyo', symbol: 'An' }],
-  browser: { searchable: true, categoryFilter: true, pagination: 'pages', pageSize: 12 },
+  browser: { searchable: true, pagination: 'pages', pageSize: 12 },
 });
 ```
 
-These functions return objects you can update with `setItems`, `setTheme`, `setColorMode`, `updateOptions`, and clean up with `destroy`.
+## Update a grid
 
-## Where do fonts and artwork come from?
+Call `setItems(items)` to replace the data. Use `setTheme(theme)` or `setColorMode(mode)` to update the appearance. Call `destroy()` when your app removes the widget.
 
-Tessiox accepts custom font families and image URLs but doesn't bundle your art or load fonts for you. Include the files and CSS in your own app; then reference them through your item data.
+```js
+browser.setItems([{ id: 'luna', label: 'Luna', symbol: 'Lu' }]);
+```
 
-Continue with [tiles and styling](tiles-and-styling.md) or [layouts](layouts.md).
+For custom images and fonts, serve the assets from your app and reference them in your [tile styles](tiles-and-styling.md).
